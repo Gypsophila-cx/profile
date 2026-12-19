@@ -119,6 +119,34 @@ summary {cursor:pointer; color:var(--blue);}
 .prose hr {border:0;border-top:1px solid var(--line);margin:2rem 0;}
 .prose img, .prose iframe, .prose video, .prose > svg {max-width:100%;}
 .prose img {height:auto;}
+.prose figure:not(.highlight), .prose center:has(img) {
+  display:block;
+  margin:1.55em auto;
+  text-align:center;
+  break-inside:avoid;
+}
+.prose .figure-images {display:flex;justify-content:center;align-items:center;}
+.prose .figure-images.paired {gap:1.5%;}
+.prose .figure-images.paired img {max-width:49%;}
+.prose figure:not(.highlight) img, .prose center > img {
+  display:block;
+  margin-inline:auto;
+  min-width:0;
+  float:none;
+}
+.prose figure:not(.highlight) figcaption, .prose center:has(img) > div:has(> span) {
+  display:block!important;
+  clear:both;
+  max-width:42rem;
+  padding:0!important;
+  margin:.65rem auto 0;
+  text-align:center;
+  text-wrap:pretty;
+  font-size:.94rem;
+  line-height:1.6;
+  color:var(--muted)!important;
+}
+.prose .figure-images img {margin-inline:0;}
 .hexo-reveal-embed iframe {width:100%;aspect-ratio:16/9;height:auto;border:0;}
 .prose > div:not(.highlight), .prose > figure {max-width:100%;overflow-x:auto;}
 .prose table, .highlight, .prose pre {max-width:100%;overflow-x:auto;display:block;}

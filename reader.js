@@ -86,8 +86,9 @@
     if (image.closest('pre,code,button,svg,mjx-container,.emoji')) continue;
     const anchor = image.closest('a');
     if (anchor && anchor.href !== image.src && !/\.(png|jpe?g|gif|webp|svg|avif)([?#]|$)/i.test(anchor.href)) continue;
-    const label = image.alt.trim().replace(/^something is wrong!?$/i,'') ||
-      image.closest('figure,center')?.querySelector('figcaption,span')?.textContent.trim() || '';
+    const legend = image.closest('figure')?.querySelector('figcaption');
+    const label = image.alt.trim().replace(/^(?:something is wrong!?|image \d+|diagram)$/i,'') ||
+      legend?.textContent.trim() || '';
     const trigger = anchor || image;
     if (!anchor) {
       trigger.tabIndex = 0;
@@ -103,7 +104,8 @@
       level = 0;
       photo.alt = label;
       photo.src = anchor?.href || image.currentSrc || image.src;
-      caption.textContent = label;
+      if (legend) caption.replaceChildren(...Array.from(legend.childNodes, node => node.cloneNode(true)));
+      else caption.textContent = label;
       dialog.showModal();
       resize();
       dialog.querySelector('.dismiss').focus();

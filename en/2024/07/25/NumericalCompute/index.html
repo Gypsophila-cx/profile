@@ -5,7 +5,7 @@
 <meta name="robots" content="noindex,nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Foundations of Numerical Computing · αₙ</title>
-<meta name="description" content="Numerical linear algebra, numerical analysis and the solution of differential equations.">
+<meta name="description" content="A guide to Chinese lecture notes on numerical linear algebra, approximation and discretization by finite differences and finite elements.">
 <link rel="canonical" href="index.html">
 
 <link rel="alternate" hreflang="en" href="index.html">
@@ -13,7 +13,7 @@
 
 <link rel="alternate" type="application/atom+xml" title="α" href="../../../../../atom.xml">
 <link rel="icon" type="image/svg+xml" href="../../../../../alpha.svg">
-<link rel="stylesheet" href="../../../../../academic.css?v=alpha-n">
+<link rel="stylesheet" href="../../../../../academic.css?v=figures-2">
 <link rel="stylesheet" href="../../../../../css/reveal-embed.css">
 <meta name="generator" content="Hexo 7.1.1"><style>mjx-container[jax="SVG"] {
   direction: ltr;
@@ -161,8 +161,9 @@ mjx-container[display="true"] + br {
       </nav>
     </details>
     
-    <div class="prose" lang="en"><p>These course notes progress from linear systems to function approximation and the discretization of differential equations. The linked lecture notes are in Chinese.</p>
-<h2 id="Numerical-linear-algebra"><a href="#Numerical-linear-algebra" class="headerlink" title="Numerical linear algebra"></a>Numerical linear algebra</h2><ul>
+    <div class="prose" lang="en"><p>These lecture notes, written in Chinese, are organized into four parts. Numerical linear algebra concerns the solution of discrete systems, while numerical analysis studies the approximation of continuous objects. The remaining parts connect these problems through two discretizations of differential equations. Finite differences start from grid functions, and finite elements start from a weak formulation and a finite-dimensional trial space.</p>
+<h2 id="Numerical-linear-algebra"><a href="#Numerical-linear-algebra" class="headerlink" title="Numerical linear algebra"></a>Numerical linear algebra</h2><p>Conditioning and backward error describe distinct sources of inaccuracy. The condition number quantifies the sensitivity of the solution to perturbations of the data. The backward error measures the perturbation needed to make the computed result exact.</p>
+<ul>
 <li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/MatrixCompute/LinearSystemAnalysis.pdf">Numerical computation and error analysis</a></li>
 <li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/MatrixCompute/DirectMethod.pdf">Direct methods for linear systems</a></li>
 <li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/MatrixCompute/IterativeMethod.pdf">Iterative methods for linear systems</a></li>
@@ -173,7 +174,8 @@ mjx-container[display="true"] + br {
 <li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/NumericalAnalysis/NIntDiff.pdf">Numerical differentiation and quadrature</a></li>
 <li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/NumericalAnalysis/NODE.pdf">Numerical solution of ordinary differential equations</a></li>
 </ul>
-<h2 id="Finite-differences"><a href="#Finite-differences" class="headerlink" title="Finite differences"></a>Finite differences</h2><ul>
+<h2 id="Finite-differences"><a href="#Finite-differences" class="headerlink" title="Finite differences"></a>Finite differences</h2><p>The local truncation error measures how closely a difference scheme approximates the differential equation. Deducing a global convergence rate also requires a stability estimate along the chosen sequence of refined grids.</p>
+<ul>
 <li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/FiniteDifferenceMethod/PDES.pdf">Well-posedness</a></li>
 <li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/FiniteDifferenceMethod/Convergence.pdf">Convergence</a></li>
 <li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/FiniteDifferenceMethod/FDM.pdf">Three model problems and their difference schemes</a></li>
@@ -203,10 +205,10 @@ mjx-container[display="true"] + br {
 </ol>
 </div>
     
-    <script defer src="../../../../../reader.js?v=1"></script>
+    <script defer src="../../../../../reader.js?v=2"></script>
     <nav class="adjacent" aria-label="More posts">
       <a rel="prev" href="../../../../../2024/06/04/HahnRiesz_Approx/index.html">← Proving Approximability with the Hahn–Banach and Riesz Representation Theorems</a>
-      <a rel="next" href="../../../09/16/Algebra/index.html">Algebra →</a>
+      <a rel="next" href="../../../09/16/AdvRealAnalysis/index.html">Advanced Real Analysis →</a>
     </nav>
     
   </article>

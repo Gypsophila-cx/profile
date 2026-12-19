@@ -5,7 +5,7 @@
 <meta name="robots" content="noindex,nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CSIAM 2024 年会回顾 · αₙ</title>
-<meta name="description" content="在南京举行的中国工业与应用数学学会年会报告笔记。">
+<meta name="description" content="按会议日程整理南京年会的四场专题会议的报告，涵盖随机算法、谱方法与特征值计算。">
 <link rel="canonical" href="index.html">
 
 <link rel="alternate" hreflang="zh-CN" href="index.html">
@@ -13,7 +13,7 @@
 
 <link rel="alternate" type="application/atom+xml" title="α" href="../../../../atom.xml">
 <link rel="icon" type="image/svg+xml" href="../../../../alpha.svg">
-<link rel="stylesheet" href="../../../../academic.css?v=alpha-n">
+<link rel="stylesheet" href="../../../../academic.css?v=figures-2">
 <link rel="stylesheet" href="../../../../css/reveal-embed.css">
 <meta name="generator" content="Hexo 7.1.1"><style>mjx-container[jax="SVG"] {
   direction: ltr;
@@ -161,9 +161,9 @@ mjx-container[display="true"] + br {
       </nav>
     </details>
     
-    <div class="prose" lang="zh-CN"><p>这份笔记整理了我在南京参加中国工业与应用数学学会 2024 年年会期间听取的四场专题会议。各条记录概述报告中我最关注的算法问题，报告人的姓名沿用中文写法。</p>
+    <div class="prose" lang="zh-CN"><p>本文根据中国工业与应用数学学会 2024 年南京年会的听会记录整理，选取四场专题会议中的算法问题。报告按会议日程编排，主要涉及随机投影、结构保持、预条件与谱逼近。各条概述限于报告所讨论的问题与方法。</p>
 <h2 id="第一天"><a href="#第一天" class="headerlink" title="第一天"></a>第一天</h2><h3 id="TM21-随机与智能计算"><a href="#TM21-随机与智能计算" class="headerlink" title="TM21 随机与智能计算"></a>TM21 随机与智能计算</h3><ul>
-<li><strong>杜魁</strong> 讨论了大规模 <mjx-container class="MathJax" jax="SVG"><svg style="vertical-align: 0;" xmlns="http://www.w3.org/2000/svg" width="5.028ex" height="1.507ex" role="img" focusable="false" viewBox="0 -666 2222.4 666"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mn"><use href="#mx0"></use></g><g data-mml-node="mo" transform="translate(722.2,0)"><use href="#mx1"></use></g><g data-mml-node="mn" transform="translate(1722.4,0)"><use href="#mx0"></use></g></g></g></svg></mjx-container> 分块线性系统的 Krylov 子空间方法。重点是同时对角化与 Hessenberg 化，以及先用随机投影构造预条件子和直接求解投影问题之间的区别。</li>
+<li><strong>杜魁</strong> 讨论了大规模 <mjx-container class="MathJax" jax="SVG"><svg style="vertical-align: 0;" xmlns="http://www.w3.org/2000/svg" width="5.028ex" height="1.507ex" role="img" focusable="false" viewBox="0 -666 2222.4 666"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mn"><use href="#mx0"></use></g><g data-mml-node="mo" transform="translate(722.2,0)"><use href="#mx1"></use></g><g data-mml-node="mn" transform="translate(1722.4,0)"><use href="#mx0"></use></g></g></g></svg></mjx-container> 分块线性系统的 Krylov 子空间方法。报告涉及同时对角化与 Hessenberg 化，并比较了随机投影的两种用途，即构造预条件子与直接求解投影后的问题。</li>
 <li><strong>徐玮谓</strong> 介绍了矩阵随机重整化。用低秩 QB 分解近似矩阵时，关键在于检测数值秩，从而控制计算量。</li>
 <li><strong>肖传福</strong> 介绍了求高阶张量最佳秩一逼近的 HOSCF 算法，讨论了子问题的解耦、张量条件数与停止准则。</li>
 <li><strong>丰博</strong> 从适定性和条件数出发，分析了信赖域子问题解对数据扰动的一阶响应。</li>
@@ -181,7 +181,7 @@ mjx-container[display="true"] + br {
 <li><strong>邵嗣烘</strong> 讨论了三种自适应策略，分别调整基函数的尺度、中心位置和展开阶数。</li>
 <li><strong>刘文杰</strong> 通过构造分数阶 Peano 核，研究分数阶函数空间中的 Gegenbauer 逼近误差。</li>
 <li><strong>盛长涛</strong> 讨论了线性偏微分方程的谱 Monte Carlo 方法及其误差估计。分析此类算法时应区分谱截断误差和随机采样误差。</li>
-<li><strong>徐宽</strong> 介绍了 Fredholm 型卷积算子的谱逼近，重点是如何利用 Legendre 系数的递推关系填充算子矩阵。</li>
+<li><strong>徐宽</strong> 介绍了 Fredholm 型卷积算子的谱逼近，利用 Legendre 系数之间的递推关系构造算子矩阵。</li>
 </ul>
 <h3 id="TM07-特征值计算的方法与应用"><a href="#TM07-特征值计算的方法与应用" class="headerlink" title="TM07 特征值计算的方法与应用"></a>TM07 特征值计算的方法与应用</h3><ul>
 <li><strong>李铁香</strong> 讨论了光子准晶的保结构算法，重点是如何在降维计算后恢复原问题中的物理量。</li>
@@ -191,7 +191,7 @@ mjx-container[display="true"] + br {
 </ul>
 </div>
     
-    <script defer src="../../../../reader.js?v=1"></script>
+    <script defer src="../../../../reader.js?v=2"></script>
     <nav class="adjacent" aria-label="相邻文章">
       <a rel="prev" href="../../23/FGModuleOnPID/index.html">← 主理想整环上有限生成模的结构定理</a>
       <a rel="next" href="../../../11/04/RadonMeasure/index.html">Radon 测度 →</a>

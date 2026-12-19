@@ -5,7 +5,7 @@
 <meta name="robots" content="noindex,nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>高等实分析 · αₙ</title>
-<meta name="description" content="中国科学技术大学 2024 年秋季高等实分析课程笔记索引。">
+<meta name="description" content="中国科学技术大学 2024 年秋季高等实分析课程索引，涵盖测度、积分、函数空间与调和分析。">
 <link rel="canonical" href="index.html">
 
 <link rel="alternate" hreflang="zh-CN" href="index.html">
@@ -13,7 +13,7 @@
 
 <link rel="alternate" type="application/atom+xml" title="α" href="../../../../atom.xml">
 <link rel="icon" type="image/svg+xml" href="../../../../alpha.svg">
-<link rel="stylesheet" href="../../../../academic.css?v=alpha-n">
+<link rel="stylesheet" href="../../../../academic.css?v=figures-2">
 <link rel="stylesheet" href="../../../../css/reveal-embed.css">
 <meta name="generator" content="Hexo 7.1.1"><style>mjx-container[jax="SVG"] {
   direction: ltr;
@@ -161,15 +161,15 @@ mjx-container[display="true"] + br {
       </nav>
     </details>
     
-    <div class="prose" lang="zh-CN"><p>这组六篇笔记整理自中国科学技术大学 2024 年秋季学期的高等实分析课程（MATH5001P），授课教师为沈舜麟。课程资料见<a target="_blank" rel="noopener" href="https://yujunao.github.io/24FallAdvRA.html">课程主页</a>。</p>
+    <div class="prose" lang="zh-CN"><p>本系列共六篇，整理自沈舜麟老师于 2024 年秋季在中国科学技术大学讲授的高等实分析课程（MATH5001P）。<a target="_blank" rel="noopener" href="https://yujunao.github.io/24FallAdvRA.html">课程主页</a>列出了相关资料。前三篇从测度与积分的构造出发，研究可积函数构成的赋范空间。后三篇通过对偶性与 Fourier 分析，讨论测度表示、函数的正则性以及微分方程的分布解。</p>
 <h2 id="从测度到积分"><a href="#从测度到积分" class="headerlink" title="从测度到积分"></a>从测度到积分</h2><p><strong>第一章　<a href="../../22/MeasureTheory/index.html">测度论初步</a></strong></p>
-<p>如何从区间的长度出发定义更一般集合的测度？先介绍半环、半代数、代数与 <mjx-container class="MathJax" jax="SVG"><svg style="vertical-align: -0.025ex;" xmlns="http://www.w3.org/2000/svg" width="1.292ex" height="1ex" role="img" focusable="false" viewBox="0 -431 571 442"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><use href="#mx0"></use></g></g></g></svg></mjx-container>-代数，再用预测度和外测度说明 Carathéodory 构造、延拓与完备化。单调类定理用于把集合代数上的结论推广到生成的 <mjx-container class="MathJax" jax="SVG"><svg style="vertical-align: -0.025ex;" xmlns="http://www.w3.org/2000/svg" width="1.292ex" height="1ex" role="img" focusable="false" viewBox="0 -431 571 442"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><use href="#mx0"></use></g></g></g></svg></mjx-container>-代数。最后讨论符号测度的 Hahn 分解、Jordan 分解和 Radon–Nikodym 导数。</p>
+<p>区间长度的延拓是构造测度的基本范例。本章先区分半环、半代数、代数和 <mjx-container class="MathJax" jax="SVG"><svg style="vertical-align: -0.025ex;" xmlns="http://www.w3.org/2000/svg" width="1.292ex" height="1ex" role="img" focusable="false" viewBox="0 -431 571 442"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><use href="#mx0"></use></g></g></g></svg></mjx-container>-代数，再从预测度构造外测度，给出 Carathéodory 延拓定理及测度的完备化。单调类定理说明，若满足某一性质的集合构成单调类，且其中包含给定的代数，则该性质在生成的 <mjx-container class="MathJax" jax="SVG"><svg style="vertical-align: -0.025ex;" xmlns="http://www.w3.org/2000/svg" width="1.292ex" height="1ex" role="img" focusable="false" viewBox="0 -431 571 442"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><use href="#mx0"></use></g></g></g></svg></mjx-container>-代数上成立。最后讨论符号测度的 Hahn 分解、Jordan 分解及 Radon–Nikodym 导数。</p>
 <p><strong>第二章　<a href="../../../10/10/IntDiff/index.html">积分与微分</a></strong></p>
-<p>从简单函数构造 Lebesgue 积分，用单调收敛定理、Fatou 引理与控制收敛定理讨论极限与积分的交换。随后研究多重积分与积分次序，以及 Lebesgue 微分定理、有界变差函数和微积分基本定理之间的联系。</p>
+<p>从简单函数出发构造 Lebesgue 积分。单调收敛定理与控制收敛定理给出交换极限与积分的充分条件，Fatou 引理则在较弱的假设下给出下极限估计。随后讨论乘积空间上的积分次序，以及 Lebesgue 微分定理、有界变差函数与微积分基本定理之间的联系。</p>
 <h2 id="函数空间与测度表示"><a href="#函数空间与测度表示" class="headerlink" title="函数空间与测度表示"></a>函数空间与测度表示</h2><p><strong>第三章　<a href="../../../10/18/LpSpace/index.html"><mjx-container class="MathJax" jax="SVG"><svg style="vertical-align: 0;" xmlns="http://www.w3.org/2000/svg" width="2.533ex" height="1.545ex" role="img" focusable="false" viewBox="0 -683 1119.7 683"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="msup"><g data-mml-node="mi"><use href="#mx1"></use></g><g data-mml-node="mi" transform="translate(714,363) scale(0.707)"><use href="#mx2"></use></g></g></g></g></svg></mjx-container> 空间</a></strong></p>
 <p>从 Hölder 与 Minkowski 不等式出发，研究 <mjx-container class="MathJax" jax="SVG"><svg style="vertical-align: 0;" xmlns="http://www.w3.org/2000/svg" width="2.533ex" height="1.545ex" role="img" focusable="false" viewBox="0 -683 1119.7 683"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="msup"><g data-mml-node="mi"><use href="#mx1"></use></g><g data-mml-node="mi" transform="translate(714,363) scale(0.707)"><use href="#mx2"></use></g></g></g></g></svg></mjx-container> 空间的完备性、对偶与嵌入。分布函数把积分估计转化为水平集测度的估计，并引出弱型估计、插值定理与紧性准则。</p>
 <p><strong>第四章　<a href="../../../11/04/RadonMeasure/index.html">Radon 测度</a></strong></p>
-<p>在局部紧 Hausdorff 空间上，紧支撑连续函数上的正线性泛函如何确定一个测度？这一问题将测度的正则性与 Riesz 表示定理联系起来。</p>
+<p>在局部紧 Hausdorff 空间上，Riesz 表示定理将紧支撑连续函数上的每个正线性泛函表示为对唯一 Radon 测度的积分。证明的关键在于先用连续函数确定开集的测度，再利用正则性确定一般 Borel 集的测度。</p>
 <h2 id="Fourier-分析与分布"><a href="#Fourier-分析与分布" class="headerlink" title="Fourier 分析与分布"></a>Fourier 分析与分布</h2><p><strong>第五章　<a href="../../../11/13/HarmonicAnalysis/index.html">调和分析基础</a></strong></p>
 <p>由圆周上的 Fourier 级数过渡到欧氏空间上的 Fourier 变换，介绍 Schwartz 空间、缓增分布和 Sobolev 空间，并用 Littlewood–Paley 分解研究不同频段对函数正则性的贡献。</p>
 <p><strong>第六章　<a href="../../../12/06/Distribution/index.html">分布理论</a></strong></p>
@@ -182,10 +182,10 @@ mjx-container[display="true"] + br {
 </ol>
 </div>
     
-    <script defer src="../../../../reader.js?v=1"></script>
+    <script defer src="../../../../reader.js?v=2"></script>
     <nav class="adjacent" aria-label="相邻文章">
-      <a rel="prev" href="../Algebra/index.html">← 代数学</a>
-      <a rel="next" href="../../22/ModuleTheory/index.html">模论初步 →</a>
+      <a rel="prev" href="../../../07/25/NumericalCompute/index.html">← 数值计算基础</a>
+      <a rel="next" href="../Algebra/index.html">代数学 →</a>
     </nav>
     
     

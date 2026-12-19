@@ -5,7 +5,7 @@
 <meta name="robots" content="noindex,nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Advanced Real Analysis · αₙ</title>
-<meta name="description" content="An index of advanced real analysis notes from fall 2024 at USTC.">
+<meta name="description" content="An index of USTC’s fall 2024 advanced real analysis notes on measures, integration, function spaces and harmonic analysis.">
 <link rel="canonical" href="index.html">
 
 <link rel="alternate" hreflang="en" href="index.html">
@@ -13,7 +13,7 @@
 
 <link rel="alternate" type="application/atom+xml" title="α" href="../../../../../atom.xml">
 <link rel="icon" type="image/svg+xml" href="../../../../../alpha.svg">
-<link rel="stylesheet" href="../../../../../academic.css?v=alpha-n">
+<link rel="stylesheet" href="../../../../../academic.css?v=figures-2">
 <link rel="stylesheet" href="../../../../../css/reveal-embed.css">
 <meta name="generator" content="Hexo 7.1.1"><style>mjx-container[jax="SVG"] {
   direction: ltr;
@@ -161,15 +161,15 @@ mjx-container[display="true"] + br {
       </nav>
     </details>
     
-    <div class="prose" lang="en"><p>These six notes are based on Advanced Real Analysis (MATH5001P), taught by Shunlin Shen at the University of Science and Technology of China in autumn 2024. The <a target="_blank" rel="noopener" href="https://yujunao.github.io/24FallAdvRA.html">course website</a> lists the teaching materials.</p>
+    <div class="prose" lang="en"><p>These six chapters are based on Advanced Real Analysis (MATH5001P), taught by Shunlin Shen at the University of Science and Technology of China in autumn 2024. The <a target="_blank" rel="noopener" href="https://yujunao.github.io/24FallAdvRA.html">course website</a> lists the teaching materials. The first three chapters develop measure and integration and study the resulting normed spaces of functions. The last three use duality and Fourier analysis to study representation by measures, regularity of functions and distributional solutions of differential equations.</p>
 <h2 id="From-measures-to-integrals"><a href="#From-measures-to-integrals" class="headerlink" title="From measures to integrals"></a>From measures to integrals</h2><p><strong>Chapter 1. <a href="../../22/MeasureTheory/index.html">Measure theory</a></strong></p>
-<p>How can the length of an interval determine the measure of more general sets? After introducing semirings, semialgebras, algebras and <mjx-container class="MathJax" jax="SVG"><svg style="vertical-align: -0.025ex;" xmlns="http://www.w3.org/2000/svg" width="1.292ex" height="1ex" role="img" focusable="false" viewBox="0 -431 571 442"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><use href="#mx0"></use></g></g></g></svg></mjx-container>-algebras, we use premeasures and outer measures to develop Carathéodory’s construction, extension theorem and completion. The monotone class theorem extends results from an algebra to the <mjx-container class="MathJax" jax="SVG"><svg style="vertical-align: -0.025ex;" xmlns="http://www.w3.org/2000/svg" width="1.292ex" height="1ex" role="img" focusable="false" viewBox="0 -431 571 442"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><use href="#mx0"></use></g></g></g></svg></mjx-container>-algebra it generates. The chapter concludes with the Hahn and Jordan decompositions of signed measures and the Radon–Nikodym derivative.</p>
+<p>Extending interval length provides a model for constructing measures. This chapter distinguishes semirings, semialgebras, algebras and <mjx-container class="MathJax" jax="SVG"><svg style="vertical-align: -0.025ex;" xmlns="http://www.w3.org/2000/svg" width="1.292ex" height="1ex" role="img" focusable="false" viewBox="0 -431 571 442"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><use href="#mx0"></use></g></g></g></svg></mjx-container>-algebras, constructs an outer measure from a premeasure and develops Carathéodory’s extension theorem and the completion of a measure. The monotone class theorem extends a property from an algebra to the generated <mjx-container class="MathJax" jax="SVG"><svg style="vertical-align: -0.025ex;" xmlns="http://www.w3.org/2000/svg" width="1.292ex" height="1ex" role="img" focusable="false" viewBox="0 -431 571 442"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><use href="#mx0"></use></g></g></g></svg></mjx-container>-algebra whenever the sets with that property form a monotone class. The chapter concludes with the Hahn and Jordan decompositions of signed measures and the Radon–Nikodym derivative.</p>
 <p><strong>Chapter 2. <a href="../../../10/10/IntDiff/index.html">Integration and differentiation</a></strong></p>
-<p>Starting with simple functions, we construct the Lebesgue integral and examine the interchange of limits and integrals through monotone convergence, Fatou’s lemma and dominated convergence. We then study the order of integration in product spaces and the connections between Lebesgue differentiation, functions of bounded variation and the fundamental theorem of calculus.</p>
+<p>The Lebesgue integral is constructed from simple functions. The monotone and dominated convergence theorems give sufficient conditions for interchanging limits and integrals, while Fatou’s lemma gives a lower-limit estimate under weaker hypotheses. The chapter then examines the order of integration on product spaces and the connections between Lebesgue differentiation, functions of bounded variation and the fundamental theorem of calculus.</p>
 <h2 id="Function-spaces-and-representation-by-measures"><a href="#Function-spaces-and-representation-by-measures" class="headerlink" title="Function spaces and representation by measures"></a>Function spaces and representation by measures</h2><p><strong>Chapter 3. <a href="../../../10/18/LpSpace/index.html"><mjx-container class="MathJax" jax="SVG"><svg style="vertical-align: 0;" xmlns="http://www.w3.org/2000/svg" width="2.533ex" height="1.545ex" role="img" focusable="false" viewBox="0 -683 1119.7 683"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="msup"><g data-mml-node="mi"><use href="#mx1"></use></g><g data-mml-node="mi" transform="translate(714,363) scale(0.707)"><use href="#mx2"></use></g></g></g></g></svg></mjx-container> spaces</a></strong></p>
 <p>Hölder’s and Minkowski’s inequalities provide the starting point for completeness, duality and embeddings of <mjx-container class="MathJax" jax="SVG"><svg style="vertical-align: 0;" xmlns="http://www.w3.org/2000/svg" width="2.533ex" height="1.545ex" role="img" focusable="false" viewBox="0 -683 1119.7 683"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="msup"><g data-mml-node="mi"><use href="#mx1"></use></g><g data-mml-node="mi" transform="translate(714,363) scale(0.707)"><use href="#mx2"></use></g></g></g></g></svg></mjx-container> spaces. Distribution functions relate integral estimates to measures of level sets. We then study weak-type estimates, interpolation and compactness criteria.</p>
 <p><strong>Chapter 4. <a href="../../../11/04/RadonMeasure/index.html">Radon measures</a></strong></p>
-<p>How does a positive linear functional on compactly supported continuous functions determine a measure on a locally compact Hausdorff space? This question links regularity of measures to the Riesz representation theorem.</p>
+<p>On a locally compact Hausdorff space, the Riesz representation theorem identifies each positive linear functional on compactly supported continuous functions with integration against a unique Radon measure. The proof uses continuous functions to determine the measure of open sets and regularity to recover the measure of arbitrary Borel sets.</p>
 <h2 id="Fourier-analysis-and-distributions"><a href="#Fourier-analysis-and-distributions" class="headerlink" title="Fourier analysis and distributions"></a>Fourier analysis and distributions</h2><p><strong>Chapter 5. <a href="../../../11/13/HarmonicAnalysis/index.html">Harmonic analysis</a></strong></p>
 <p>We pass from Fourier series on the circle to the Fourier transform on Euclidean space, introduce the Schwartz space, tempered distributions and Sobolev spaces, and use the Littlewood–Paley decomposition to relate frequency localization to regularity.</p>
 <p><strong>Chapter 6. <a href="../../../12/06/Distribution/index.html">Distribution theory</a></strong></p>
@@ -182,10 +182,10 @@ mjx-container[display="true"] + br {
 </ol>
 </div>
     
-    <script defer src="../../../../../reader.js?v=1"></script>
+    <script defer src="../../../../../reader.js?v=2"></script>
     <nav class="adjacent" aria-label="More posts">
-      <a rel="prev" href="../Algebra/index.html">← Algebra</a>
-      <a rel="next" href="../../22/ModuleTheory/index.html">Introduction to Module Theory →</a>
+      <a rel="prev" href="../../../07/25/NumericalCompute/index.html">← Foundations of Numerical Computing</a>
+      <a rel="next" href="../Algebra/index.html">Algebra →</a>
     </nav>
     
   </article>

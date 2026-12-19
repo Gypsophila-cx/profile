@@ -5,7 +5,7 @@
 <meta name="robots" content="noindex,nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>数值计算基础 · αₙ</title>
-<meta name="description" content="数值线性代数、数值分析与微分方程数值解。">
+<meta name="description" content="按数值线性代数、逼近与离散化的关系编排中文讲义，涵盖有限差分法与有限元方法。">
 <link rel="canonical" href="index.html">
 
 <link rel="alternate" hreflang="zh-CN" href="index.html">
@@ -13,7 +13,7 @@
 
 <link rel="alternate" type="application/atom+xml" title="α" href="../../../../atom.xml">
 <link rel="icon" type="image/svg+xml" href="../../../../alpha.svg">
-<link rel="stylesheet" href="../../../../academic.css?v=alpha-n">
+<link rel="stylesheet" href="../../../../academic.css?v=figures-2">
 <link rel="stylesheet" href="../../../../css/reveal-embed.css">
 <meta name="generator" content="Hexo 7.1.1"><style>mjx-container[jax="SVG"] {
   direction: ltr;
@@ -161,8 +161,9 @@ mjx-container[display="true"] + br {
       </nav>
     </details>
     
-    <div class="prose" lang="zh-CN"><p>以下课程笔记依次讨论线性系统、函数逼近和微分方程的离散化。各节链接指向中文讲义。</p>
-<h2 id="数值线性代数"><a href="#数值线性代数" class="headerlink" title="数值线性代数"></a>数值线性代数</h2><ul>
+    <div class="prose" lang="zh-CN"><p>本组中文讲义分为四部分。数值线性代数与数值分析分别讨论离散系统的求解和连续对象的逼近。有限差分法与有限元方法将这两类问题联系起来，前者从网格函数出发，后者从弱形式和有限维试探空间出发。</p>
+<h2 id="数值线性代数"><a href="#数值线性代数" class="headerlink" title="数值线性代数"></a>数值线性代数</h2><p>以下各节区分两类误差来源。问题的条件数描述解对输入扰动的敏感性，算法的后向误差则衡量计算结果可以视为多大扰动下的精确解。</p>
+<ul>
 <li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/MatrixCompute/LinearSystemAnalysis.pdf">数值计算和误差分析基础</a></li>
 <li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/MatrixCompute/DirectMethod.pdf">线性方程组的直接解法</a></li>
 <li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/MatrixCompute/IterativeMethod.pdf">线性方程组的迭代解法</a></li>
@@ -173,14 +174,15 @@ mjx-container[display="true"] + br {
 <li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/NumericalAnalysis/NIntDiff.pdf">数值微分和数值积分</a></li>
 <li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/NumericalAnalysis/NODE.pdf">常微分方程数值解</a></li>
 </ul>
-<h2 id="有限差分法"><a href="#有限差分法" class="headerlink" title="有限差分法"></a>有限差分法</h2><ul>
+<h2 id="有限差分法"><a href="#有限差分法" class="headerlink" title="有限差分法"></a>有限差分法</h2><p>局部截断误差刻画差分格式对微分方程的逼近精度。由局部估计推出整体收敛阶，还需要与网格加密过程相容的稳定性估计。</p>
+<ul>
 <li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/FiniteDifferenceMethod/PDES.pdf">适定性理论</a></li>
 <li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/FiniteDifferenceMethod/Convergence.pdf">收敛性理论</a></li>
 <li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/FiniteDifferenceMethod/FDM.pdf">三类模型问题及其差分格式</a></li>
 <li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/FiniteDifferenceMethod/DispersionAndDissipation.pdf">色散性和耗散性</a></li>
 </ul>
 <h2 id="有限元方法"><a href="#有限元方法" class="headerlink" title="有限元方法"></a>有限元方法</h2><ul>
-<li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/FiniteElementMethod/Sobolev.pdf">Sobolev空间基础</a></li>
+<li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/FiniteElementMethod/Sobolev.pdf">Sobolev 空间基础</a></li>
 <li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/FiniteElementMethod/FEM.pdf">椭圆边值问题的有限元方法和误差分析</a></li>
 </ul>
 <h2 id="参考文献"><a href="#参考文献" class="headerlink" title="参考文献"></a>参考文献</h2><ol>
@@ -203,10 +205,10 @@ mjx-container[display="true"] + br {
 </ol>
 </div>
     
-    <script defer src="../../../../reader.js?v=1"></script>
+    <script defer src="../../../../reader.js?v=2"></script>
     <nav class="adjacent" aria-label="相邻文章">
       <a rel="prev" href="../../../../zh/2024/06/04/HahnRiesz_Approx/index.html">← 用 Hahn–Banach 与 Riesz 表示定理证明可逼近性</a>
-      <a rel="next" href="../../../09/16/Algebra/index.html">代数学 →</a>
+      <a rel="next" href="../../../09/16/AdvRealAnalysis/index.html">高等实分析 →</a>
     </nav>
     
     

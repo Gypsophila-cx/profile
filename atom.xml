@@ -6,7 +6,7 @@
   <link href="https://chenx.space/profile/atom.xml" rel="self" />
   
   <link href="https://chenx.space/profile/" />
-  <updated>2026-12-19T10:20:13.832Z</updated>
+  <updated>2026-12-19T12:30:14.335Z</updated>
   <id>https://chenx.space/profile/</id>
   
   <author>
@@ -21,12 +21,12 @@
     <link href="https://chenx.space/profile/2026/11/04/HierarchicalMat/" />
     <id>https://chenx.space/profile/2026/11/04/HierarchicalMat/</id>
     <published>2026-11-04T07:04:19.000Z</published>
-    <updated>2026-12-19T10:20:13.832Z</updated>
+    <updated>2026-12-19T12:30:14.335Z</updated>
     
     
     
     
-    <summary type="text">从拟可分矩阵、SSS 和 HSS 到 H 与 H² 矩阵，比较不同层次结构如何压缩远场相互作用，以及嵌套基如何在各层之间复用。</summary>
+    <summary type="text">比较 H、H²、SSS 与 HSS 矩阵的低秩表示，分析基的复用与消元过程中秩的变化。</summary>
     
     
     
@@ -44,12 +44,12 @@
     <link href="https://chenx.space/profile/2026/11/04/Butterfly/" />
     <id>https://chenx.space/profile/2026/11/04/Butterfly/</id>
     <published>2026-11-03T16:00:00.000Z</published>
-    <updated>2026-12-19T10:14:15.257Z</updated>
+    <updated>2026-12-19T12:30:55.635Z</updated>
     
     
     
     
-    <summary type="text">从互补低秩结构出发，介绍蝶形算法、蝶形分解，以及基于插值分解的矩阵构造方法。</summary>
+    <summary type="text">从互补低秩结构推导蝶形递推，比较基于相位插值、矩阵分解与骨架选取的构造方法。</summary>
     
     
     
@@ -67,12 +67,12 @@
     <link href="https://chenx.space/profile/2026/10/17/SphericalHarmonic/" />
     <id>https://chenx.space/profile/2026/10/17/SphericalHarmonic/</id>
     <published>2026-10-17T07:40:32.000Z</published>
-    <updated>2026-12-19T10:16:58.797Z</updated>
+    <updated>2026-12-19T12:31:23.017Z</updated>
     
     
     
     
-    <summary type="text">梳理球谐变换的快速算法，讨论经向与纬向计算的不同结构。</summary>
+    <summary type="text">区分经度和纬度方向的计算，比较快速球谐变换的预计算成本、单次变换复杂度与误差传播。</summary>
     
     
     
@@ -92,12 +92,12 @@
     <link href="https://chenx.space/profile/2026/10/17/DiskAndSphere/" />
     <id>https://chenx.space/profile/2026/10/17/DiskAndSphere/</id>
     <published>2026-10-17T06:32:56.000Z</published>
-    <updated>2026-12-19T10:23:38.677Z</updated>
+    <updated>2026-12-19T12:32:30.299Z</updated>
     
     
     
     
-    <summary type="text">圆盘与球面上的函数逼近方法，以及极坐标下的计算问题。</summary>
+    <summary type="text">比较双重覆盖下的保结构低秩逼近与 Jacobi 谱方法，分析原点和极点处的正则性约束。</summary>
     
     
     
@@ -115,12 +115,12 @@
     <link href="https://chenx.space/profile/2026/10/17/DomainBoundedByCurves/" />
     <id>https://chenx.space/profile/2026/10/17/DomainBoundedByCurves/</id>
     <published>2026-10-16T16:00:00.000Z</published>
-    <updated>2026-12-19T10:30:11.527Z</updated>
+    <updated>2026-12-19T12:24:22.122Z</updated>
     
     
     
     
-    <summary type="text">如何在代数曲线围成的二维区域上构造稀疏谱方法求解偏微分方程。</summary>
+    <summary type="text">利用广义 Koornwinder 基构造稀疏微分矩阵，分析区域边界的代数结构对带宽的影响。</summary>
     
     
     
@@ -138,12 +138,12 @@
     <link href="https://chenx.space/profile/2026/07/25/VolterraIntegralEqn/" />
     <id>https://chenx.space/profile/2026/07/25/VolterraIntegralEqn/</id>
     <published>2026-07-24T16:00:00.000Z</published>
-    <updated>2026-12-19T10:28:27.726Z</updated>
+    <updated>2026-12-19T12:32:30.298Z</updated>
     
     
     
     
-    <summary type="text">整理求解 Volterra 积分方程的经典数值方法。</summary>
+    <summary type="text">比较第二类 Volterra 方程的谱配点法与三角形谱方法，推导核的逼近次数与离散带宽的关系。</summary>
     
     
     
@@ -161,12 +161,12 @@
     <link href="https://chenx.space/profile/2026/03/29/ApproxOnSquare/" />
     <id>https://chenx.space/profile/2026/03/29/ApproxOnSquare/</id>
     <published>2026-03-28T16:00:00.000Z</published>
-    <updated>2026-12-19T10:26:03.099Z</updated>
+    <updated>2026-12-19T12:26:58.815Z</updated>
     
     
     
     
-    <summary type="text">从二元函数的低秩分离表示理解正方形上的逼近，笔记依据 Alex Townsend 的博士论文。</summary>
+    <summary type="text">从连续 Gauss 消元推导自适应低秩逼近，区分分离秩与各坐标方向的多项式次数。</summary>
     
     
     
@@ -182,12 +182,12 @@
     <link href="https://chenx.space/profile/2026/03/21/RBF/" />
     <id>https://chenx.space/profile/2026/03/21/RBF/</id>
     <published>2026-03-20T16:00:00.000Z</published>
-    <updated>2026-12-19T10:11:03.184Z</updated>
+    <updated>2026-12-19T12:26:58.816Z</updated>
     
     
     
     
-    <summary type="text">形状参数如何影响逼近精度与矩阵条件数，以及有界区域上稳定的最小二乘逼近。</summary>
+    <summary type="text">分析高斯基函数的形状参数对条件数的影响，并估计截断奇异值分解后的最小二乘残差。</summary>
     
     
     
@@ -205,12 +205,12 @@
     <link href="https://chenx.space/profile/2026/03/13/DiskSpectralMethod/" />
     <id>https://chenx.space/profile/2026/03/13/DiskSpectralMethod/</id>
     <published>2026-03-12T16:00:00.000Z</published>
-    <updated>2026-12-19T10:25:49.357Z</updated>
+    <updated>2026-12-19T12:28:57.722Z</updated>
     
     
     
     
-    <summary type="text">比较圆盘上插值与 Poisson 方程求解的七种谱方法。</summary>
+    <summary type="text">以插值和 Poisson 方程为例，比较七种圆盘谱方法对原点正则性与边界条件的处理。</summary>
     
     
     
@@ -228,12 +228,12 @@
     <link href="https://chenx.space/profile/2026/03/12/AAA/" />
     <id>https://chenx.space/profile/2026/03/12/AAA/</id>
     <published>2026-03-11T16:00:00.000Z</published>
-    <updated>2026-12-19T10:22:06.843Z</updated>
+    <updated>2026-12-19T12:26:58.817Z</updated>
     
     
     
     
-    <summary type="text">Nakatsukasa、Sète 与 Trefethen 的自适应有理逼近算法。</summary>
+    <summary type="text">推导重心有理逼近中的贪心选点与权重更新，区分线性化残差、样本误差和区域上的一致误差。</summary>
     
     
     
@@ -249,12 +249,12 @@
     <link href="https://chenx.space/profile/2026/03/08/OscillatoryDE/" />
     <id>https://chenx.space/profile/2026/03/08/OscillatoryDE/</id>
     <published>2026-03-07T16:00:00.000Z</published>
-    <updated>2026-12-19T10:24:18.448Z</updated>
+    <updated>2026-12-19T12:26:58.817Z</updated>
     
     
     
     
-    <summary type="text">Stojimirovic 与 Bremer 关于振荡方程求解器的工作。</summary>
+    <summary type="text">用 Riccati 方程计算高频区间的相位导数，再以 Appell 方程延拓至低频区间。</summary>
     
     
     
@@ -272,21 +272,21 @@
     <link href="https://chenx.space/profile/2026/02/05/LaplaceTransform/" />
     <id>https://chenx.space/profile/2026/02/05/LaplaceTransform/</id>
     <published>2026-02-04T16:00:00.000Z</published>
-    <updated>2026-12-19T10:24:18.451Z</updated>
+    <updated>2026-12-19T12:26:58.818Z</updated>
     
     
     
     
-    <summary type="text">从基本性质到数值反演方法。</summary>
+    <summary type="text">从收敛半平面出发，分析正实轴上的 Laguerre 快速求和与复直线上的数值反演。</summary>
     
     
     
     <category term="Study" scheme="https://chenx.space/profile/categories/Study/" />
     
     
-    <category term="Analysis" scheme="https://chenx.space/profile/tags/Analysis/" />
-    
     <category term="Scientific Computing" scheme="https://chenx.space/profile/tags/Scientific-Computing/" />
+    
+    <category term="Analysis" scheme="https://chenx.space/profile/tags/Analysis/" />
     
   </entry>
   
@@ -295,12 +295,12 @@
     <link href="https://chenx.space/profile/2026/01/29/Quadrature/" />
     <id>https://chenx.space/profile/2026/01/29/Quadrature/</id>
     <published>2026-01-28T16:00:00.000Z</published>
-    <updated>2026-12-19T10:17:44.816Z</updated>
+    <updated>2026-12-19T12:26:58.819Z</updated>
     
     
     
     
-    <summary type="text">比较两类求积公式的节点、权重与数值积分效果。</summary>
+    <summary type="text">由 Chebyshev 多项式的矩和 Jacobi 矩阵的特征向量分别构造两类求积权重。</summary>
     
     
     
@@ -316,12 +316,12 @@
     <link href="https://chenx.space/profile/2026/01/28/Clenshaw/" />
     <id>https://chenx.space/profile/2026/01/28/Clenshaw/</id>
     <published>2026-01-27T16:00:00.000Z</published>
-    <updated>2026-12-19T10:17:44.812Z</updated>
+    <updated>2026-12-19T12:26:58.820Z</updated>
     
     
     
     
-    <summary type="text">利用三项递推关系计算正交多项式展开的值。</summary>
+    <summary type="text">将三项递推写成三角方程组，由转置系统的回代推导正交多项式级数的求值算法。</summary>
     
     
     
@@ -337,12 +337,12 @@
     <link href="https://chenx.space/profile/2025/11/21/WeightResidual/" />
     <id>https://chenx.space/profile/2025/11/21/WeightResidual/</id>
     <published>2025-11-20T16:00:00.000Z</published>
-    <updated>2026-12-19T10:19:11.055Z</updated>
+    <updated>2026-12-19T12:26:00.823Z</updated>
     
     
     
     
-    <summary type="text">Pseudospectral, moment, least-squares and Galerkin methods.</summary>
+    <summary type="text">The choice of test functions distinguishes collocation, Galerkin, moment and least-squares methods.</summary>
     
     
     
@@ -358,12 +358,12 @@
     <link href="https://chenx.space/profile/2025/06/22/JacobiMatrices/" />
     <id>https://chenx.space/profile/2025/06/22/JacobiMatrices/</id>
     <published>2025-06-21T16:00:00.000Z</published>
-    <updated>2026-12-19T10:10:38.830Z</updated>
+    <updated>2026-12-19T12:25:22.471Z</updated>
     
     
     
     
-    <summary type="text">The connections between moments, orthogonal polynomials and Jacobi matrices.</summary>
+    <summary type="text">Three-term recurrences connect orthogonal polynomials to tridiagonal matrices, the Lanczos process and spectral measures.</summary>
     
     
     
@@ -373,16 +373,16 @@
   </entry>
   
   <entry>
-    <title>对偶算法与增广拉格朗日法</title>
+    <title>对偶方法与分块优化</title>
     <link href="https://chenx.space/profile/2025/06/10/DualAlgorithm/" />
     <id>https://chenx.space/profile/2025/06/10/DualAlgorithm/</id>
     <published>2025-06-09T16:00:00.000Z</published>
-    <updated>2026-12-19T10:20:28.888Z</updated>
+    <updated>2026-12-19T12:26:58.785Z</updated>
     
     
     
     
-    <summary type="text">对偶方法、交替方向乘子法与分块坐标下降法。</summary>
+    <summary type="text">从对偶问题推导增广 Lagrange 乘子法和交替方向乘子法，并讨论分块坐标更新。</summary>
     
     
     
@@ -396,12 +396,12 @@
     <link href="https://chenx.space/profile/2025/06/10/NewtonMethod/" />
     <id>https://chenx.space/profile/2025/06/10/NewtonMethod/</id>
     <published>2025-06-09T16:00:00.000Z</published>
-    <updated>2026-12-19T10:18:15.459Z</updated>
+    <updated>2026-12-19T12:26:55.552Z</updated>
     
     
     
     
-    <summary type="text">最优化算法课程笔记，讨论 Newton 法及其变体。</summary>
+    <summary type="text">分析 Hessian 矩阵的修正与近似，比较非精确 Newton 法、对称秩一更新和 BFGS 更新。</summary>
     
     
     
@@ -415,12 +415,12 @@
     <link href="https://chenx.space/profile/2025/05/26/GradMethod/" />
     <id>https://chenx.space/profile/2025/05/26/GradMethod/</id>
     <published>2025-05-25T16:00:00.000Z</published>
-    <updated>2026-12-19T10:32:25.943Z</updated>
+    <updated>2026-12-19T12:27:52.785Z</updated>
     
     
     
     
-    <summary type="text">从步长选择和收敛性分析出发，讨论次梯度法、动量法、加速近端梯度法与随机梯度法。</summary>
+    <summary type="text">比较不同梯度方法的步长选取与收敛性，涵盖次梯度法、投影法、邻近梯度法、加速方法与随机迭代。</summary>
     
     
     
@@ -434,12 +434,12 @@
     <link href="https://chenx.space/profile/2025/05/08/OptTheory/" />
     <id>https://chenx.space/profile/2025/05/08/OptTheory/</id>
     <published>2025-05-07T16:00:00.000Z</published>
-    <updated>2026-12-19T10:32:25.922Z</updated>
+    <updated>2026-12-19T12:28:25.794Z</updated>
     
     
     
     
-    <summary type="text">最优化问题的基本理论与算法分析。</summary>
+    <summary type="text">从凸集与凸函数的性质推导对偶关系，区分最优性的必要条件和充分条件。</summary>
     
     
     
