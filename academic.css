@@ -5,7 +5,7 @@
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  unicode-range: U+03B1;
+  unicode-range: U+03B1, U+006E;
   ascent-override: 45%;
   descent-override: 1%;
   line-gap-override: 0%;
@@ -58,21 +58,19 @@ a:hover, a:focus-visible { text-decoration: underline 1px currentColor; }
 }
 .mast .name {
   display: inline-block;
+  white-space: nowrap;
   color: var(--ink);
-  position: relative;
-  padding-right: .66em;
   font: 6.5rem/.56 "Math Alpha", "Cambria Math", "Times New Roman", serif;
   text-decoration: none;
+  transform: translateY(-.035em);
 }
-/* Continue the lower stroke of alpha with a damped oscillation. */
-.mast .name::after {
-  content: "";
-  position: absolute;
-  left: .556em;
-  top: .06em;
-  width: .74em;
-  height: .48em;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 74 48' preserveAspectRatio='none'%3E%3Cpath d='M2 43 C9 32 11 4 20 4 S31 36 40 34 S50 11 58 17 S65 28 72 24' fill='none' stroke='%2320577a' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center / 100% 100%;
+.mast .name sub {
+  position: relative;
+  top: .2em;
+  font-size: .52em;
+  line-height: 0;
+  vertical-align: baseline;
+  color: var(--blue);
 }
 .mast .name:hover { color: var(--blue); text-decoration: none; }
 .mast nav, footer, .pager, .terms, .meta, time, .search, summary, .topics span, .notice a {
@@ -83,7 +81,7 @@ a:hover, a:focus-visible { text-decoration: underline 1px currentColor; }
 .mast a:hover, .entry h2 a:hover, footer a:hover, .terms a:hover, .pager a:hover, .topics a:hover, .row a:hover { text-decoration: underline; }
 .mast a[aria-current], .pager a[aria-current] {color:var(--ink);text-decoration:underline;}
 .switch {border-left:1px solid var(--line); padding-left:1.15rem;}
-.intro { font-size:1.15rem; line-height:1.6; margin: -.45rem 0 2.35rem; color:#3b454d; }
+.sr-only {position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap;}
 .entry {margin: 0 0 2.1rem;}
 .entry h2 { margin:.24rem 0 .4rem; font-size:1.52rem; }
 .entry h2 a {color:var(--ink);}
@@ -145,7 +143,6 @@ mjx-container[jax="SVG"]:not([display="true"]) > svg {max-width:100%;height:auto
   .mast .name {font-size:clamp(2.875rem, 40vw - 5.15rem, 5.1rem);}
   .mast nav {gap:.4rem clamp(.55rem,3vw,1rem);font-size:.875rem;}
   .switch {padding-left:.75rem;}
-  .intro {font-size:1rem; margin-bottom:1.75rem;}
   .entry {margin-bottom:1.8rem;}
   .entry h2, h2 {font-size:1.33rem;}
   .adjacent {display:grid;}
