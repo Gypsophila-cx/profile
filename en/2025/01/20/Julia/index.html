@@ -6,11 +6,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Julia Language · α</title>
 <meta name="description" content="Notes on programming in Julia for scientific computing.">
-<link rel="canonical" href="../../../../../2025/01/20/Julia/index.html">
+<link rel="canonical" href="index.html">
+
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="alternate" hreflang="zh-CN" href="../../../../../2025/01/20/Julia/index.html">
 
 <link rel="alternate" type="application/atom+xml" title="α" href="../../../../../atom.xml">
 <link rel="icon" type="image/svg+xml" href="../../../../../alpha.svg">
-<link rel="stylesheet" href="../../../../../academic.css?v=wave-1">
+<link rel="stylesheet" href="../../../../../academic.css?v=reader-1">
 <link rel="stylesheet" href="../../../../../css/reveal-embed.css">
 <meta name="generator" content="Hexo 7.1.1"><style>mjx-container[jax="SVG"] {
   direction: ltr;
@@ -148,89 +151,47 @@ mjx-container[display="true"] + br {
        · <a href="../../../../tags/Programming/index.html">Programming</a>
     </div>
     
-    <aside class="notice"><p>Notes on programming in Julia for scientific computing.</p>
-      <a href="../../../../../2025/01/20/Julia/index.html">The original text is in Chinese. An English translation is not yet available.</a>
-    </aside>
     
     
-    <details class="contents"><summary>Contents</summary><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%A1%B9%E7%9B%AE%E7%9A%84%E5%88%9B%E5%BB%BA"><span class="toc-text">项目的创建</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%BC%95%E5%85%A5%E7%A8%8B%E5%BA%8F%E5%8C%85"><span class="toc-text">引入程序包</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81%E7%BC%96%E5%86%99"><span class="toc-text">代码编写</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%87%BD%E6%95%B0"><span class="toc-text">函数</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%9B%B8%E5%85%B3%E8%B5%84%E6%96%99"><span class="toc-text">相关资料</span></a></li></ol></details>
-    <div class="prose" lang="zh-CN"><p>作为一种专为科学计算设计的工具，Julia 的目标是构建一个前所未有的集易用、强大、高效于一体的语言，除此之外，Julia 还希望具有以下优势：</p>
-<ul>
-<li>采用 MIT 许可证：免费又开源</li>
-<li>用户自定义类型的速度与兼容性和内建类型一样好</li>
-<li>无需特意编写向量化的代码：非向量化的代码就很快</li>
-<li>为并行计算和分布式计算设计</li>
-<li>轻量级的“绿色”线程：协程</li>
-<li>低调又牛逼的类型系统</li>
-<li>优雅、可扩展的类型转换和类型提升</li>
-<li>对 Unicode 的有效支持，包括但不限于 UTF-8</li>
-<li>直接调用 C 函数，无需封装或调用特别的 API</li>
-<li>像 Shell 一样强大的管理其他进程的能力</li>
-<li>像 Lisp 一样的宏和其他元编程工具</li>
-</ul>
-<p>这篇文章主要介绍如何使用 Julia 语言创建项目、管理依赖包等内容，以及一些特殊的的语法和特性。Julia 版本为 v1.11，使用的 IDE 为 VS Code。</p>
-<h2 id="项目的创建"><a href="#项目的创建" class="headerlink" title="项目的创建"></a>项目的创建</h2><p>Julia 项目的环境配置一般由项目文件<code>Project.toml</code>和清单文件<code>Manifest.toml</code>体现。在正式开发 Julia 项目的时候往往还需要专属的环境配置文件。这样才能与全局环境区别开。这么做有 3 个好处：</p>
-<ol>
-<li>一旦有了专属的环境配置文件，我们的项目就可以独立地管理依赖包了。</li>
-<li>针对某个 Julia 项目的程序包管理操作不会影响到全局的环境配置。反之亦然。</li>
-<li>拥有环境配置文件的 Julia 项目可以为项目的分发（以供他人使用）做好准备。</li>
+    <details class="contents">
+      <summary aria-controls="outline"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 4h2m2 0h12M1 9h2m2 0h9M1 14h2m2 0h11"/></svg>Contents</summary>
+      <nav id="outline" aria-label="Table of contents">
+        <div class="outline-title">Contents<button type="button" aria-label="Close contents">×</button></div>
+        <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#Creating-a-package-and-its-environment"><span class="toc-text">Creating a package and its environment</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#Activation-and-loading"><span class="toc-text">Activation and loading</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#A-parametric-method-for-an-iterative-solver"><span class="toc-text">A parametric method for an iterative solver</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#References"><span class="toc-text">References</span></a></li></ol>
+      </nav>
+    </details>
+    
+    <div class="prose" lang="en"><p>Using Julia 1.11 and VS Code, this note describes a reproducible environment for scientific computing and illustrates type parameters with an iterative solver. Julia is distributed under the MIT license. Multiple dispatch, user-defined numerical types, compiled scalar loops and C interoperability support both prototyping and performance tuning. Tasks, threads and distributed computing offer distinct forms of parallelism.</p>
+<h2 id="Creating-a-package-and-its-environment"><a href="#Creating-a-package-and-its-environment" class="headerlink" title="Creating a package and its environment"></a>Creating a package and its environment</h2><p>In the Julia REPL, <code>pwd()</code> returns the working directory and <code>cd</code> changes it. Press <code>;</code> at an empty prompt for shell mode. The example assumes that the parent directory already exists. Press <code>]</code> to enter Pkg mode and Backspace on an empty line to return to the Julia prompt.</p>
+<figure class="highlight julia"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line">julia&gt; cd(<span class="string">raw"D:\Projects"</span>)</span><br><span class="line">julia&gt; pwd()</span><br><span class="line"><span class="string">"D:\\Projects"</span></span><br><span class="line"></span><br><span class="line">(<span class="meta">@v1</span><span class="number">.11</span>) pkg&gt; generate NewProj</span><br><span class="line">(<span class="meta">@v1</span><span class="number">.11</span>) pkg&gt; activate ./NewProj</span><br><span class="line">(NewProj) pkg&gt; add LinearAlgebra</span><br></pre></td></tr></table></figure>
+
+<p>The <code>generate</code> command creates <code>NewProj/Project.toml</code> and <code>NewProj/src/NewProj.jl</code>. The project file records the name, UUID, authors, version and direct dependencies. After dependency resolution, <code>Manifest.toml</code> records the resolved dependency graph and specific package versions. For a research application, retain both files and record the Julia version and platform.</p>
+<p>For example, the initial project metadata might read</p>
+<figure class="highlight toml"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line"><span class="attr">name</span> = <span class="string">"NewProj"</span></span><br><span class="line"><span class="attr">uuid</span> = <span class="string">"8cf3351a-842d-4fb4-9c30-cffadf565175"</span></span><br><span class="line"><span class="attr">authors</span> = [<span class="string">"Xi Chen"</span>]</span><br><span class="line"><span class="attr">version</span> = <span class="string">"0.1.0"</span></span><br></pre></td></tr></table></figure>
+
+<p>The package entry point, <code>src/NewProj.jl</code>, defines a module of the same name. The generated example contains a single function.</p>
+<figure class="highlight julia"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">module</span> NewProj</span><br><span class="line">greet() = print(<span class="string">"Hello World!"</span>)</span><br><span class="line"><span class="keyword">end</span></span><br></pre></td></tr></table></figure>
+
+<h3 id="Activation-and-loading"><a href="#Activation-and-loading" class="headerlink" title="Activation and loading"></a>Activation and loading</h3><p>The <code>activate</code> command selects the active project without changing the working directory. From inside the project directory use <code>activate .</code>. With the environment active, run</p>
+<figure class="highlight julia"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">julia&gt; <span class="keyword">import</span> NewProj</span><br><span class="line">julia&gt; NewProj.greet()</span><br><span class="line">Hello World!</span><br></pre></td></tr></table></figure>
+
+<p>After checking out the project on another machine, restore dependencies from the project root with</p>
+<figure class="highlight sh"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">julia --project=. -e <span class="string">"using Pkg; Pkg.instantiate()"</span></span><br></pre></td></tr></table></figure>
+
+<p>With no argument, <code>activate</code> normally returns to the default environment. To use the local package while developing another project, run <code>dev D:\Projects\NewProj</code> in that project’s Pkg environment. For a hosted package, pass its repository URL to <code>add</code>. An environment without access to the dependency may report that <code>import NewProj</code> cannot find the package.</p>
+<h2 id="A-parametric-method-for-an-iterative-solver"><a href="#A-parametric-method-for-an-iterative-solver" class="headerlink" title="A parametric method for an iterative solver"></a>A parametric method for an iterative solver</h2><p>Richardson iteration forms the residual <code>r = b - A*x</code> and updates the approximation to <code>x + ω*r</code>. The following implementation accepts real or complex floating-point data of a common element type.</p>
+<figure class="highlight julia"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">using</span> LinearAlgebra</span><br><span class="line"></span><br><span class="line"><span class="keyword">function</span> richardson(A::<span class="built_in">AbstractMatrix</span>{T}, b::<span class="built_in">AbstractVector</span>{T};</span><br><span class="line">                    ω=one(T), tol=sqrt(eps(real(T))), maxiter=<span class="number">1000</span></span><br><span class="line">                   ) <span class="keyword">where</span> {T&lt;:<span class="built_in">Union</span>{<span class="built_in">AbstractFloat</span>,<span class="built_in">Complex</span>{&lt;:<span class="built_in">AbstractFloat</span>}}}</span><br><span class="line">    n = length(b)</span><br><span class="line">    size(A) == (n,n) || throw(<span class="built_in">DimensionMismatch</span>(<span class="string">"expected a square system"</span>))</span><br><span class="line">    maxiter &gt;= <span class="number">0</span> &amp;&amp; tol &gt;= <span class="number">0</span> || throw(<span class="built_in">ArgumentError</span>(<span class="string">"negative limit"</span>))</span><br><span class="line">    x = zeros(T, n)</span><br><span class="line">    threshold = tol * norm(b)</span><br><span class="line">    <span class="keyword">for</span> k <span class="keyword">in</span> <span class="number">0</span>:maxiter</span><br><span class="line">        r = b - A*x</span><br><span class="line">        norm(r) &lt;= threshold &amp;&amp; <span class="keyword">return</span> (x=x, steps=k, converged=<span class="literal">true</span>)</span><br><span class="line">        k == maxiter &amp;&amp; <span class="keyword">break</span></span><br><span class="line">        x .+= ω .* r</span><br><span class="line">    <span class="keyword">end</span></span><br><span class="line">    <span class="keyword">return</span> (x=x, steps=maxiter, converged=<span class="literal">false</span>)</span><br><span class="line"><span class="keyword">end</span></span><br><span class="line"></span><br><span class="line">A = [<span class="number">2.0</span> -<span class="number">1.0</span>; -<span class="number">1.0</span> <span class="number">2.0</span>]</span><br><span class="line">richardson(A, [<span class="number">1.0</span>, <span class="number">1.0</span>]; ω=<span class="number">0.5</span>)</span><br></pre></td></tr></table></figure>
+
+<p>The example matrix has eigenvalues 1 and 3. With <code>ω=0.5</code>, the iteration matrix has spectral radius 0.5. Convergence must be checked separately for a general matrix. The return value distinguishes satisfaction of the residual test from exhaustion of the iteration budget.</p>
+<p>The parameter <code>where {T}</code> relates the element types of the matrix and vector. The tolerance is real even when the unknowns are complex, so it need not have type <code>T</code>. Julia generally specializes methods for the concrete types supplied at a call. Explicit argument constraints primarily express the interface and guide dispatch. Performance tuning also requires checking type stability and allocations. For large systems, reuse a residual buffer and call <code>mul!</code> to avoid allocating a new matrix–vector product at each step.</p>
+<h2 id="References"><a href="#References" class="headerlink" title="References"></a>References</h2><ol>
+<li><a target="_blank" rel="noopener" href="https://docs.julialang.org/en/v1.11/">Julia Documentation</a>. <a target="_blank" rel="noopener" href="https://docs.julialang.org/en/v1.11/manual/functions/">Functions</a> and <a target="_blank" rel="noopener" href="https://docs.julialang.org/en/v1.11/manual/performance-tips/">Performance tips</a>.</li>
+<li><a target="_blank" rel="noopener" href="https://pkgdocs.julialang.org/v1/creating-packages/">Pkg.jl. Creating packages</a>.</li>
+<li><a target="_blank" rel="noopener" href="https://docs.juliacn.com/latest/">Julia 中文文档</a>. <a target="_blank" rel="noopener" href="https://docs.juliacn.com/latest/manual/performance-tips/">性能建议</a>.</li>
 </ol>
-<p>如此一来，上述构建的 Julia 项目可以成为独立的、可重用的以及对分发友好的项目。</p>
-<p>现在开始演示如何创建一个新的 Julia 项目。一般地，创建一个 Julia 项目分为以下几步：<br><strong>Step 1.</strong> 首先在命令行中通过输入<code>julia</code>命令进入到 REPL 环境，接着键入<code>shell</code>进入 shell 模式中，并使用<code>cd</code>命令进入某个专用的目录（比如<code>~/Projects</code>）。此时可以使用<code>pwd</code>函数确认一下当前的目录：</p>
-<figure class="highlight julia"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">julia&gt; pwd()</span><br><span class="line"><span class="string">"D:\\Projects"</span></span><br></pre></td></tr></table></figure>
-
-<p>Julia中的<code>pwd</code>函数的含义就是打印当前的工作目录，与在命令行中输入<code>pwd</code>命令的作用是类似的，只不过调用表达式<code>pwd()</code>的求值结果是一个字符串。</p>
-<p><strong>Step 2.</strong> 在确认了工作目录之后，按<code>]</code>键切换到 REPL 环境的 pkg 模式，然后输入<code>generate</code>命令，并后跟一个空格和项目的名称<code>NewProj</code>：</p>
-<figure class="highlight julia"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">(<span class="meta">@v1</span><span class="number">.11</span>) pkg&gt; generate NewProj</span><br><span class="line">  Generating  project NewProj:</span><br><span class="line">    NewProj\Project.toml</span><br><span class="line">    NewProj\src\NewProj.jl</span><br></pre></td></tr></table></figure>
-
-<p>注意，<code>generate</code>命令后面追加的参数是我们要创建的 Julia 项目的名称，这个命令在当前路径下创建了一个名为<code>NewPorj</code>的目录，并在该目录下生成了两个文件。一个是项目文件<code>Project.toml</code>，另一个是<code>src</code>目录（即源码目录）下的源码文件<code>NewPorj.jl</code>。</p>
-<p>我们先来看项目文件，它的内容如下：</p>
-<figure class="highlight toml"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line"><span class="attr">name</span> = <span class="string">"NewProj"</span></span><br><span class="line"><span class="attr">uuid</span> = <span class="string">"8cf3351a-842d-4fb4-9c30-cffadf565175"</span></span><br><span class="line"><span class="attr">authors</span> = [<span class="string">"Gypsophila-cx &lt;1404384078@qq.com&gt;"</span>]</span><br><span class="line"><span class="attr">version</span> = <span class="string">"0.1.0"</span></span><br></pre></td></tr></table></figure>
-
-<p>这里有 4 个条目，分别代表项目的名称、UUID、作者信息和初始版本号。其中的 UUID 是 Julia 的程序包管理器自动生成的。而项目作者信息是从当前操作系统中的 Git 配置信息复制过来的。</p>
-<p>我们再来看源码文件<code>NewProj.jl</code>的内容：</p>
-<figure class="highlight julia"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">module</span> NewProj</span><br><span class="line"></span><br><span class="line">greet() = print(<span class="string">"Hello World!"</span>)</span><br><span class="line"></span><br><span class="line"><span class="keyword">end</span> <span class="comment"># module NewProj</span></span><br></pre></td></tr></table></figure>
-
-<p>其中只定义了一个名为<code>NewProj</code>的模块。并且，该模块仅包含了一个可以向计算机的标准输出打印<code>Hello World!</code>的函数<code>greet</code>。这显然只是一个简单的程序模板。不过，它为我们后续的编码开了个头。</p>
-<p>注意，这个源码文件是有重要意义的：</p>
-<ol>
-<li>该文件可以被称为<code>NewProj</code>项目的源码入口。或者说，它是这个项目的主源码文件。这是由于该文件的主文件名与项目的（主）名称是一致的。</li>
-<li>该文件中定义的（最外层的）模块<code>NewProj</code>将会是其所属项目的主模块（或者说默认模块）。这是由于该模块的名称与项目的（主）名称是一致的。</li>
-</ol>
-<p>正因为有了这样的一个源码文件，使得<code>NewProj</code>项目可以被 Julia 视为一个程序包。更明确地讲，如果存在一个名为<code>X</code>或<code>X.jl</code>的 Julia 项目，只要该项目包含一个相对路径为<code>src/X.jl</code>的源码文件，并且在该文件中定义的最外层模块名为<code>X</code>，那么它就是一个有效的程序包。</p>
-<h3 id="引入程序包"><a href="#引入程序包" class="headerlink" title="引入程序包"></a>引入程序包</h3><p>既然<code>NewProj.jl</code>项目已经是一个有效的程序包了，那么我们就可以在代码中对它进行引入（更明确地说，是引入它的主模块<code>NewProj</code>）。具体怎么做呢？</p>
-<p>当我们试图在全局环境中导入该程序包的时候，Julia 会提示找不到这个程序包：</p>
-<figure class="highlight julia"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br></pre></td><td class="code"><pre><span class="line">julia&gt; <span class="keyword">import</span> NewProj</span><br><span class="line">ERROR: <span class="built_in">ArgumentError</span>: Package NewProj not found <span class="keyword">in</span> current path.</span><br><span class="line">- Run <span class="string">`import Pkg; Pkg.add("NewProj")`</span> to install the NewProj package.</span><br><span class="line">Stacktrace:</span><br><span class="line"> [<span class="number">1</span>] <span class="keyword">macro</span> expansion</span><br><span class="line">   @ .\loading.jl:<span class="number">2223</span> [inlined]</span><br><span class="line"> [<span class="number">2</span>] <span class="keyword">macro</span> expansion</span><br><span class="line">   @ .\lock.jl:<span class="number">273</span> [inlined]</span><br><span class="line"> [<span class="number">3</span>] __require(into::<span class="built_in">Module</span>, mod::<span class="built_in">Symbol</span>)</span><br><span class="line">   @ Base .\loading.jl:<span class="number">2198</span></span><br><span class="line"> [<span class="number">4</span>] <span class="comment">#invoke_in_world#3</span></span><br><span class="line">   @ .\essentials.jl:<span class="number">1089</span> [inlined]</span><br><span class="line"> [<span class="number">5</span>] invoke_in_world</span><br><span class="line">   @ .\essentials.jl:<span class="number">1086</span> [inlined]</span><br><span class="line"> [<span class="number">6</span>] require(into::<span class="built_in">Module</span>, mod::<span class="built_in">Symbol</span>)</span><br><span class="line">   @ Base .\loading.jl:<span class="number">2191</span></span><br></pre></td></tr></table></figure>
-
-<p>为了解决这个问题，需要首先在 REPL 环境下使用<code>;</code>命令进入 shell 模式，接着使用<code>cd NewProj</code>命令进入到<code>NewProj.jl</code>项目所在的目录，然后切换到 pkg 模式，并输入命令<code>activate .</code>。注意，这里的输入是<code>activate</code>加一个空格<code> </code>，再加一个英文点号<code>.</code>。示例如下：</p>
-<figure class="highlight julia"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br></pre></td><td class="code"><pre><span class="line">julia&gt; pwd()</span><br><span class="line"><span class="string">"D:\\Projects"</span></span><br><span class="line"><span class="comment"># tap `;` to enter shell mode</span></span><br><span class="line">shell&gt; cd NewProj</span><br><span class="line">D:\Projects\NewProj</span><br><span class="line"><span class="comment"># tap `backspace` to exit shell mode, then tap `]` to enter pkg mode</span></span><br><span class="line">(<span class="meta">@v1</span><span class="number">.11</span>) pkg&gt; activate .</span><br><span class="line">  Activating project at <span class="string">`D:\Projects\NewProj`</span></span><br><span class="line"><span class="comment"># Now the env is changed to 'NewProj'</span></span><br><span class="line">(NewProj) pkg&gt; activate</span><br><span class="line">  Activating project at <span class="string">`%USERPROFILE%\.julia\environments\v1.11`</span></span><br><span class="line"><span class="comment"># change back to the global env</span></span><br><span class="line">(<span class="meta">@v1</span><span class="number">.11</span>) pkg&gt; </span><br></pre></td></tr></table></figure>
-
-<p>命令<code>activate .</code>的作用是把程序包管理器的操作目录切换到当前项目所在的目录，即：<code>./NewProj</code>，而原本默认的操作目录是<code>\.julia\environments\v1.11</code>，对应于 Julia 的<code>v1.11</code>版本的全局环境。如果希望切换回全局环境，那么只需要再次输入命令<code>activate</code>（不加任何参数）即可。</p>
-<p>在这之后，我们再在当前的 REPL 环境中导入<code>NewProj</code>就不会有问题了：</p>
-<figure class="highlight julia"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">julia&gt; <span class="keyword">import</span> NewProj</span><br><span class="line">[ Info: Precompiling NewProj [<span class="number">8</span>cf3351a-<span class="number">842</span>d-<span class="number">4</span>fb4-<span class="number">9</span>c30-cffadf565175] </span><br><span class="line"></span><br><span class="line">julia&gt; NewProj.greet()</span><br><span class="line">Hello World!</span><br></pre></td></tr></table></figure>
-
-<p>如果确实需要在全局环境中引入<code>NewProj</code>，那么可以先把这个项目上传到一个代码托管仓库（比如 GitHub）中，然后再使用 Julia 的程序包管理器把它安装到本地的仓库目录。 </p>
-<p>比如，如果<code>NewProj.jl</code>项目以及被托管到了 GitHub 上了，经查询可知它的 git 地址是<code>git@github.com:gypsophila-cx/NewProj.git</code>，那么现在就可以直接在 REPL 环境中进行如下操作将它纳入到全局环境中：</p>
-<figure class="highlight julia"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">(v1<span class="number">.11</span>) pkg&gt; add git<span class="meta">@github</span>.com:gypsophila-cx/NewProj.git</span><br></pre></td></tr></table></figure>
-
-<p>一旦<code>NewProj</code>程序包被记录在了全局环境的项目文件中，在全局环境下引入它也就不会有问题了。</p>
-<h2 id="代码编写"><a href="#代码编写" class="headerlink" title="代码编写"></a>代码编写</h2><h3 id="函数"><a href="#函数" class="headerlink" title="函数"></a>函数</h3><p>通常情况下，我们在 Julia 中定义函数的方式是这样的：</p>
-<figure class="highlight julia"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">function</span> IterativeSovler(A::<span class="built_in">AbstractMatrix</span>{T}, b::<span class="built_in">Vector</span>{T}, tol::T=<span class="number">1e-6</span>, max_iter::<span class="built_in">Int</span>=<span class="number">1000</span>) <span class="keyword">where</span> T</span><br><span class="line">    <span class="comment"># some code</span></span><br><span class="line">    <span class="keyword">return</span> x</span><br><span class="line"><span class="keyword">end</span></span><br></pre></td></tr></table></figure>
-
-<p>上述代码给出了一个编写迭代求解器的示例。在 Julia 中，函数的参数类型是可以显式声明的，也可以不声明，这取决于程序的需求。类型声明能够帮助编译器做出优化，并为用户提供更清晰的接口。虽然类型声明不是强制性的，但在某些场合，显式声明参数类型能够提高性能、避免错误，并提升代码的可读性，而在编写时不指定类型会增加运行时开销，因为 Julia 需要动态决定如何处理参数类型。</p>
-<p>另外，上述代码中<code>where T</code>语句用于定义类型参数（type parameters），它表示函数、类型或结构体中使用的类型变量，这里<code>where T</code>使得函数<code>IterativeSovler</code>的类型能够适配不同的数据类型。这样做的好处有：</p>
-<ol>
-<li>泛化：<code>where T</code>使得<code>IterativeSovler</code>函数可以处理不同类型的数据。例如，如果传入一个<code>Float64</code>矩阵<code>A</code>和向量<code>b</code>，那么<code>T</code>就会被推断为<code>Float64</code>；如果传入<code>Complex{Float64}</code>类型的矩阵和向量，<code>T</code>就会被推断为<code>Complex{Float64}</code>。这使得函数变得更加灵活，能够处理各种数据类型。</li>
-<li>类型安全：使用类型参数<code>T</code>允许在编译时进行类型检查，从而避免类型错误。编译器会确保在调用函数时传入的所有参数（矩阵<code>A</code>和向量<code>b</code>）都具有一致的类型。</li>
-</ol>
-<h2 id="相关资料"><a href="#相关资料" class="headerlink" title="相关资料"></a>相关资料</h2><ul>
-<li>英文官方文档：<a target="_blank" rel="noopener" href="https://docs.julialang.org/en/v1/">Julia Documentation</a></li>
-<li>中文官方文档：<a target="_blank" rel="noopener" href="https://docs.juliacn.com/latest/">Julia 中文文档</a><ul>
-<li><a target="_blank" rel="noopener" href="https://docs.juliacn.com/latest/manual/performance-tips/">性能建议</a></li>
-</ul>
-</li>
-</ul>
 </div>
+    
+    <script defer src="../../../../../reader.js?v=1"></script>
     <nav class="adjacent" aria-label="More notes">
       <a rel="prev" href="../../../../../2025/01/15/TauMethod/index.html">← The Tau Method</a>
       <a rel="next" href="../../../../../2025/01/26/IterativeMethod/index.html">Iterative Methods for Sparse Linear Systems →</a>

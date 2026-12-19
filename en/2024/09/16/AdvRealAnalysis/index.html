@@ -6,11 +6,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Advanced Real Analysis · α</title>
 <meta name="description" content="An index of advanced real analysis notes from fall 2024 at USTC.">
-<link rel="canonical" href="../../../../../2024/09/16/AdvRealAnalysis/index.html">
+<link rel="canonical" href="index.html">
+
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="alternate" hreflang="zh-CN" href="../../../../../2024/09/16/AdvRealAnalysis/index.html">
 
 <link rel="alternate" type="application/atom+xml" title="α" href="../../../../../atom.xml">
 <link rel="icon" type="image/svg+xml" href="../../../../../alpha.svg">
-<link rel="stylesheet" href="../../../../../academic.css?v=wave-1">
+<link rel="stylesheet" href="../../../../../academic.css?v=reader-1">
 <link rel="stylesheet" href="../../../../../css/reveal-embed.css">
 <meta name="generator" content="Hexo 7.1.1"><style>mjx-container[jax="SVG"] {
   direction: ltr;
@@ -125,7 +128,7 @@ mjx-container[display="true"] + br {
   display: none;
 }
 </style></head>
-<body id="top">
+<body id="top"><svg aria-hidden="true" width="0" height="0" style="position:absolute"><defs><path id="mx0" d="M184 -11Q116 -11 74 34T31 147Q31 247 104 333T274 430Q275 431 414 431H552Q553 430 555 429T559 427T562 425T565 422T567 420T569 416T570 412T571 407T572 401Q572 357 507 357Q500 357 490 357T476 358H416L421 348Q439 310 439 263Q439 153 359 71T184 -11ZM361 278Q361 358 276 358Q152 358 115 184Q114 180 114 178Q106 141 106 117Q106 67 131 47T188 26Q242 26 287 73Q316 103 334 153T356 233T361 278Z"></path><path id="mx1" d="M228 637Q194 637 192 641Q191 643 191 649Q191 673 202 682Q204 683 217 683Q271 680 344 680Q485 680 506 683H518Q524 677 524 674T522 656Q517 641 513 637H475Q406 636 394 628Q387 624 380 600T313 336Q297 271 279 198T252 88L243 52Q243 48 252 48T311 46H328Q360 46 379 47T428 54T478 72T522 106T564 161Q580 191 594 228T611 270Q616 273 628 273H641Q647 264 647 262T627 203T583 83T557 9Q555 4 553 3T537 0T494 -1Q483 -1 418 -1T294 0H116Q32 0 32 10Q32 17 34 24Q39 43 44 45Q48 46 59 46H65Q92 46 125 49Q139 52 144 61Q147 65 216 339T285 628Q285 635 228 637Z"></path><path id="mx2" d="M23 287Q24 290 25 295T30 317T40 348T55 381T75 411T101 433T134 442Q209 442 230 378L240 387Q302 442 358 442Q423 442 460 395T497 281Q497 173 421 82T249 -10Q227 -10 210 -4Q199 1 187 11T168 28L161 36Q160 35 139 -51T118 -138Q118 -144 126 -145T163 -148H188Q194 -155 194 -157T191 -175Q188 -187 185 -190T172 -194Q170 -194 161 -194T127 -193T65 -192Q-5 -192 -24 -194H-32Q-39 -187 -39 -183Q-37 -156 -26 -148H-6Q28 -147 33 -136Q36 -130 94 103T155 350Q156 355 156 364Q156 405 131 405Q109 405 94 377T71 316T59 280Q57 278 43 278H29Q23 284 23 287ZM178 102Q200 26 252 26Q282 26 310 49T356 107Q374 141 392 215T411 325V331Q411 405 350 405Q339 405 328 402T306 393T286 380T269 365T254 350T243 336T235 326L232 322Q232 321 229 308T218 264T204 212Q178 106 178 102Z"></path></defs></svg>
 <header class="mast">
   <a class="name" href="../../../../index.html" aria-label="α · Home">α</a>
   <nav aria-label="Navigation">
@@ -148,60 +151,38 @@ mjx-container[display="true"] + br {
        · <a href="../../../../tags/Analysis/index.html">Analysis</a>
     </div>
     
-    <aside class="notice"><p>An index of advanced real analysis notes from fall 2024 at USTC.</p>
-      <a href="../../../../../2024/09/16/AdvRealAnalysis/index.html">The original text is in Chinese. An English translation is not yet available.</a>
-    </aside>
     
     
+    <details class="contents">
+      <summary aria-controls="outline"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 4h2m2 0h12M1 9h2m2 0h9M1 14h2m2 0h11"/></svg>Contents</summary>
+      <nav id="outline" aria-label="Table of contents">
+        <div class="outline-title">Contents<button type="button" aria-label="Close contents">×</button></div>
+        <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#From-measures-to-integrals"><span class="toc-text">From measures to integrals</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Function-spaces-and-representation-by-measures"><span class="toc-text">Function spaces and representation by measures</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Fourier-analysis-and-distributions"><span class="toc-text">Fourier analysis and distributions</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#References"><span class="toc-text">References</span></a></li></ol>
+      </nav>
+    </details>
     
-    <div class="prose" lang="zh-CN"><p>授课教师：沈舜麟</p>
-<p>课程主页：<a target="_blank" rel="noopener" href="https://yujunao.github.io/24FallAdvRA.html">2024Fall-AdvRA</a></p>
-<p><strong>Chapter 1</strong>: <a href="../../../../../2024/09/22/MeasureTheory/index.html">测度论初步</a></p>
-<ul>
-<li>半环-半代数-代数-σ代数</li>
-<li>预测度-外测度-测度-测度完备化</li>
-<li>单调类定理，Carathéodory定理，Carathéodory延拓定理</li>
-<li>符号测度，Hahn分解，Jordan分解</li>
-<li>Radon-Nikodym导数</li>
-</ul>
-<p><strong>Chapter 2</strong>: <a href="../../../../../2024/10/10/IntDiff/index.html">积分与微分</a></p>
-<ul>
-<li>Lebesgue积分的定义</li>
-<li>单调收敛定理，Fatou引理，Lebesgue控制收敛定理</li>
-<li>多重积分的定义，积分顺序交换</li>
-<li>Lebesgue微分定理</li>
-<li>有界变差函数</li>
-</ul>
-<p><strong>Chapter 3</strong>: <a href="../../../../../2024/10/18/LpSpace/index.html">L^p空间</a></p>
-<ul>
-<li>L^p空间的定义</li>
-<li>对偶空间</li>
-<li>不等式：Holder不等式，Minkowski不等式，插值不等式</li>
-<li>分布函数</li>
-<li>紧性准则</li>
-</ul>
-<p><strong>Chapter 4</strong>: <a href="../../../../../2024/11/04/RadonMeasure/index.html">Radon测度</a></p>
-<ul>
-<li>Radon测度的定义</li>
-<li>Riesz表示定理</li>
-</ul>
-<p><strong>Chapter 5</strong>: <a href="../../../../../2024/11/13/HarmonicAnalysis/index.html">Fourier分析基础</a></p>
-<ul>
-<li>单位圆周上的Fourier分析</li>
-<li>欧氏空间上的Fourier变换</li>
-<li>Schwar空间，缓增空间</li>
-<li>Littlewood-Paley理论</li>
-<li>Sobolev空间</li>
-</ul>
-<p><strong>Chapter 6</strong>: <a href="../../../../../2024/12/06/Distribution/index.html">分布理论</a></p>
-<ul>
-<li>三种重要空间</li>
-<li>分布以及分布的卷积</li>
-<li>不同空间的关系</li>
-<li>分布的Fourier变换以及相关应用</li>
-</ul>
-<p><strong>参考书目：</strong><br>【1】Folland, G. B. (2013). Real analysis: modern techniques and their applications. John Wiley &amp; Sons.<br>【2】严加安，测度论讲义 (2004).<br>【3】Rudin, W. (1987). Real and complex analysis. Tata McGraw-Hill Education.<br>【4】Stein, E. M., &amp; Shakarchi, R. (2010). Real analysis: measure theory, integration, and Hilbert spaces. Princeton University Press.</p>
+    <div class="prose" lang="en"><p>These six notes are based on Advanced Real Analysis (MATH5001P), taught by Shunlin Shen at the University of Science and Technology of China in autumn 2024. The <a target="_blank" rel="noopener" href="https://yujunao.github.io/24FallAdvRA.html">course website</a> lists the teaching materials.</p>
+<h2 id="From-measures-to-integrals"><a href="#From-measures-to-integrals" class="headerlink" title="From measures to integrals"></a>From measures to integrals</h2><p><strong>Chapter 1. <a href="../../22/MeasureTheory/index.html">Measure theory</a></strong></p>
+<p>How can the length of an interval determine the measure of more general sets? After introducing semirings, semialgebras, algebras and <mjx-container class="MathJax" jax="SVG"><svg style="vertical-align: -0.025ex;" xmlns="http://www.w3.org/2000/svg" width="1.292ex" height="1ex" role="img" focusable="false" viewBox="0 -431 571 442"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><use href="#mx0"></use></g></g></g></svg></mjx-container>-algebras, we use premeasures and outer measures to develop Carathéodory’s construction, extension theorem and completion. The monotone class theorem extends results from an algebra to the <mjx-container class="MathJax" jax="SVG"><svg style="vertical-align: -0.025ex;" xmlns="http://www.w3.org/2000/svg" width="1.292ex" height="1ex" role="img" focusable="false" viewBox="0 -431 571 442"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mi"><use href="#mx0"></use></g></g></g></svg></mjx-container>-algebra it generates. The chapter concludes with the Hahn and Jordan decompositions of signed measures and the Radon–Nikodym derivative.</p>
+<p><strong>Chapter 2. <a href="../../../10/10/IntDiff/index.html">Integration and differentiation</a></strong></p>
+<p>Starting with simple functions, we construct the Lebesgue integral and examine the interchange of limits and integrals through monotone convergence, Fatou’s lemma and dominated convergence. We then study the order of integration in product spaces and the connections between Lebesgue differentiation, functions of bounded variation and the fundamental theorem of calculus.</p>
+<h2 id="Function-spaces-and-representation-by-measures"><a href="#Function-spaces-and-representation-by-measures" class="headerlink" title="Function spaces and representation by measures"></a>Function spaces and representation by measures</h2><p><strong>Chapter 3. <a href="../../../10/18/LpSpace/index.html"><mjx-container class="MathJax" jax="SVG"><svg style="vertical-align: 0;" xmlns="http://www.w3.org/2000/svg" width="2.533ex" height="1.545ex" role="img" focusable="false" viewBox="0 -683 1119.7 683"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="msup"><g data-mml-node="mi"><use href="#mx1"></use></g><g data-mml-node="mi" transform="translate(714,363) scale(0.707)"><use href="#mx2"></use></g></g></g></g></svg></mjx-container> spaces</a></strong></p>
+<p>Hölder’s and Minkowski’s inequalities provide the starting point for completeness, duality and embeddings of <mjx-container class="MathJax" jax="SVG"><svg style="vertical-align: 0;" xmlns="http://www.w3.org/2000/svg" width="2.533ex" height="1.545ex" role="img" focusable="false" viewBox="0 -683 1119.7 683"><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="msup"><g data-mml-node="mi"><use href="#mx1"></use></g><g data-mml-node="mi" transform="translate(714,363) scale(0.707)"><use href="#mx2"></use></g></g></g></g></svg></mjx-container> spaces. Distribution functions relate integral estimates to measures of level sets. We then study weak-type estimates, interpolation and compactness criteria.</p>
+<p><strong>Chapter 4. <a href="../../../11/04/RadonMeasure/index.html">Radon measures</a></strong></p>
+<p>How does a positive linear functional on compactly supported continuous functions determine a measure on a locally compact Hausdorff space? This question links regularity of measures to the Riesz representation theorem.</p>
+<h2 id="Fourier-analysis-and-distributions"><a href="#Fourier-analysis-and-distributions" class="headerlink" title="Fourier analysis and distributions"></a>Fourier analysis and distributions</h2><p><strong>Chapter 5. <a href="../../../11/13/HarmonicAnalysis/index.html">Harmonic analysis</a></strong></p>
+<p>We pass from Fourier series on the circle to the Fourier transform on Euclidean space, introduce the Schwartz space, tempered distributions and Sobolev spaces, and use the Littlewood–Paley decomposition to relate frequency localization to regularity.</p>
+<p><strong>Chapter 6. <a href="../../../12/06/Distribution/index.html">Distribution theory</a></strong></p>
+<p>We compare the topologies and duals of the spaces of smooth functions, compactly supported smooth functions and Schwartz functions. Distributional differentiation, convolution and the Fourier transform provide tools for constructing fundamental solutions of linear partial differential equations.</p>
+<h2 id="References"><a href="#References" class="headerlink" title="References"></a>References</h2><ol>
+<li>G. B. Folland. <em>Real Analysis: Modern Techniques and Their Applications</em>. Wiley, 2013.</li>
+<li>J.-A. Yan. <em>Lectures on Measure Theory</em> (in Chinese). 2004.</li>
+<li>W. Rudin. <em>Real and Complex Analysis</em>. Tata McGraw-Hill, 1987.</li>
+<li>E. M. Stein and R. Shakarchi. <em>Real Analysis: Measure Theory, Integration, and Hilbert Spaces</em>. Princeton University Press, 2010.</li>
+</ol>
 </div>
+    
+    <script defer src="../../../../../reader.js?v=1"></script>
     <nav class="adjacent" aria-label="More notes">
       <a rel="prev" href="../Algebra/index.html">← Algebra</a>
       <a rel="next" href="../../22/ModuleTheory/index.html">Introduction to Module Theory →</a>

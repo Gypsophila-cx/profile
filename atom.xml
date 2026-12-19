@@ -1,12 +1,12 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>α</title>
   
   <subtitle>Blog</subtitle>
-  <link href="https://chenx.space/profile/atom.xml" rel="self"/>
+  <link href="https://chenx.space/profile/atom.xml" rel="self" />
   
-  <link href="https://chenx.space/profile/"/>
-  <updated>2026-12-16T07:38:41.858Z</updated>
+  <link href="https://chenx.space/profile/" />
+  <updated>2026-12-19T10:20:13.832Z</updated>
   <id>https://chenx.space/profile/</id>
   
   <author>
@@ -16,402 +16,435 @@
   
   <generator uri="https://hexo.io/">Hexo</generator>
   
-  
-  
-  
-  
   <entry>
-    <title>Hierarchical Matrices</title>
-    <link href="https://chenx.space/profile/2026/11/04/HierarchicalMat/"/>
+    <title>层次矩阵</title>
+    <link href="https://chenx.space/profile/2026/11/04/HierarchicalMat/" />
     <id>https://chenx.space/profile/2026/11/04/HierarchicalMat/</id>
     <published>2026-11-04T07:04:19.000Z</published>
-    <updated>2026-11-04T12:30:27.104Z</updated>
+    <updated>2026-12-19T10:20:13.832Z</updated>
     
     
     
     
-    <summary type="html">Basic review for hierarchical matrices, including quasiseparable, SSS, HSS, H and H^2 matrices. Hierarchical matrix methods exploit the low-rank structure of off-diagonal or well-separated matrix blocks and use *nested bases* to compress and reuse interactions across multiple scales.</summary>
+    <summary type="text">从拟可分矩阵、SSS 和 HSS 到 H 与 H² 矩阵，比较不同层次结构如何压缩远场相互作用，以及嵌套基如何在各层之间复用。</summary>
     
     
     
-    <category term="Study" scheme="https://chenx.space/profile/categories/Study/"/>
+    <category term="Study" scheme="https://chenx.space/profile/categories/Study/" />
     
     
-    <category term="Scientific Computing" scheme="https://chenx.space/profile/tags/Scientific-Computing/"/>
+    <category term="Scientific Computing" scheme="https://chenx.space/profile/tags/Scientific-Computing/" />
     
-    <category term="Fast Algorithm" scheme="https://chenx.space/profile/tags/Fast-Algorithm/"/>
+    <category term="Fast Algorithm" scheme="https://chenx.space/profile/tags/Fast-Algorithm/" />
     
   </entry>
   
   <entry>
-    <title>Butterfly Algorithm</title>
-    <link href="https://chenx.space/profile/2026/11/04/Butterfly/"/>
+    <title>蝶形算法</title>
+    <link href="https://chenx.space/profile/2026/11/04/Butterfly/" />
     <id>https://chenx.space/profile/2026/11/04/Butterfly/</id>
     <published>2026-11-03T16:00:00.000Z</published>
-    <updated>2026-11-04T12:11:14.051Z</updated>
+    <updated>2026-12-19T10:14:15.257Z</updated>
     
     
     
     
-    <summary type="html">From complementary low-rank structure to butterfly algorithms, butterfly factorization, and interpolative decomposition butterfly factorization.</summary>
+    <summary type="text">从互补低秩结构出发，介绍蝶形算法、蝶形分解，以及基于插值分解的矩阵构造方法。</summary>
     
     
     
-    <category term="Study" scheme="https://chenx.space/profile/categories/Study/"/>
+    <category term="Study" scheme="https://chenx.space/profile/categories/Study/" />
     
     
-    <category term="Scientific Computing" scheme="https://chenx.space/profile/tags/Scientific-Computing/"/>
+    <category term="Scientific Computing" scheme="https://chenx.space/profile/tags/Scientific-Computing/" />
     
-    <category term="Fast Algorithm" scheme="https://chenx.space/profile/tags/Fast-Algorithm/"/>
+    <category term="Fast Algorithm" scheme="https://chenx.space/profile/tags/Fast-Algorithm/" />
     
   </entry>
   
   <entry>
-    <title>Spherical harmonic transform</title>
-    <link href="https://chenx.space/profile/2026/10/17/SphericalHarmonic/"/>
+    <title>球谐变换</title>
+    <link href="https://chenx.space/profile/2026/10/17/SphericalHarmonic/" />
     <id>https://chenx.space/profile/2026/10/17/SphericalHarmonic/</id>
     <published>2026-10-17T07:40:32.000Z</published>
-    <updated>2026-11-04T07:02:11.107Z</updated>
+    <updated>2026-12-19T10:16:58.797Z</updated>
     
     
     
     
-    <summary type="html">Review some efficient methods for spherical harmonic transform.</summary>
+    <summary type="text">梳理球谐变换的快速算法，讨论经向与纬向计算的不同结构。</summary>
     
     
     
-    <category term="Study" scheme="https://chenx.space/profile/categories/Study/"/>
+    <category term="Study" scheme="https://chenx.space/profile/categories/Study/" />
     
     
-    <category term="Scientific Computing" scheme="https://chenx.space/profile/tags/Scientific-Computing/"/>
+    <category term="Scientific Computing" scheme="https://chenx.space/profile/tags/Scientific-Computing/" />
     
-    <category term="Fast Algorithm" scheme="https://chenx.space/profile/tags/Fast-Algorithm/"/>
+    <category term="Fast Algorithm" scheme="https://chenx.space/profile/tags/Fast-Algorithm/" />
     
-    <category term="Spectral Methods" scheme="https://chenx.space/profile/tags/Spectral-Methods/"/>
+    <category term="Spectral Methods" scheme="https://chenx.space/profile/tags/Spectral-Methods/" />
     
   </entry>
   
   <entry>
-    <title>Computation on disk and sphere</title>
-    <link href="https://chenx.space/profile/2026/10/17/DiskAndSphere/"/>
+    <title>圆盘与球面上的数值计算</title>
+    <link href="https://chenx.space/profile/2026/10/17/DiskAndSphere/" />
     <id>https://chenx.space/profile/2026/10/17/DiskAndSphere/</id>
     <published>2026-10-17T06:32:56.000Z</published>
-    <updated>2026-10-22T02:51:31.004Z</updated>
+    <updated>2026-12-19T10:23:38.677Z</updated>
     
     
     
     
-    <summary type="html">State of the art methods for approximation on polar and spherical geometries.</summary>
+    <summary type="text">圆盘与球面上的函数逼近方法，以及极坐标下的计算问题。</summary>
     
     
     
-    <category term="Study" scheme="https://chenx.space/profile/categories/Study/"/>
+    <category term="Study" scheme="https://chenx.space/profile/categories/Study/" />
     
     
-    <category term="Scientific Computing" scheme="https://chenx.space/profile/tags/Scientific-Computing/"/>
+    <category term="Scientific Computing" scheme="https://chenx.space/profile/tags/Scientific-Computing/" />
     
-    <category term="Spectral Methods" scheme="https://chenx.space/profile/tags/Spectral-Methods/"/>
+    <category term="Spectral Methods" scheme="https://chenx.space/profile/tags/Spectral-Methods/" />
     
   </entry>
   
   <entry>
-    <title>Spectral method on domains bounded by planar curves</title>
-    <link href="https://chenx.space/profile/2026/10/17/DomainBoundedByCurves/"/>
+    <title>平面曲线围成区域上的谱方法</title>
+    <link href="https://chenx.space/profile/2026/10/17/DomainBoundedByCurves/" />
     <id>https://chenx.space/profile/2026/10/17/DomainBoundedByCurves/</id>
     <published>2026-10-16T16:00:00.000Z</published>
-    <updated>2026-10-18T13:24:22.593Z</updated>
+    <updated>2026-12-19T10:30:11.527Z</updated>
     
     
     
     
-    <summary type="html">A sparse spectral method for solving partial differential equations on a class of two-dimensional geometries bounded by algebraic curves.</summary>
+    <summary type="text">如何在代数曲线围成的二维区域上构造稀疏谱方法求解偏微分方程。</summary>
     
     
     
-    <category term="Study" scheme="https://chenx.space/profile/categories/Study/"/>
+    <category term="Study" scheme="https://chenx.space/profile/categories/Study/" />
     
     
-    <category term="Scientific Computing" scheme="https://chenx.space/profile/tags/Scientific-Computing/"/>
+    <category term="Scientific Computing" scheme="https://chenx.space/profile/tags/Scientific-Computing/" />
     
-    <category term="Spectral Methods" scheme="https://chenx.space/profile/tags/Spectral-Methods/"/>
+    <category term="Spectral Methods" scheme="https://chenx.space/profile/tags/Spectral-Methods/" />
     
   </entry>
   
   <entry>
-    <title>Volterra Integral Equations</title>
-    <link href="https://chenx.space/profile/2026/07/25/VolterraIntegralEqn/"/>
+    <title>Volterra 积分方程</title>
+    <link href="https://chenx.space/profile/2026/07/25/VolterraIntegralEqn/" />
     <id>https://chenx.space/profile/2026/07/25/VolterraIntegralEqn/</id>
     <published>2026-07-24T16:00:00.000Z</published>
-    <updated>2026-10-17T06:10:04.082Z</updated>
+    <updated>2026-12-19T10:28:27.726Z</updated>
     
     
     
     
-    <summary type="html">Collect some classic numerical method for Volterra integral equations.</summary>
+    <summary type="text">整理求解 Volterra 积分方程的经典数值方法。</summary>
     
     
     
-    <category term="Study" scheme="https://chenx.space/profile/categories/Study/"/>
+    <category term="Study" scheme="https://chenx.space/profile/categories/Study/" />
     
     
-    <category term="Scientific Computing" scheme="https://chenx.space/profile/tags/Scientific-Computing/"/>
+    <category term="Scientific Computing" scheme="https://chenx.space/profile/tags/Scientific-Computing/" />
     
-    <category term="Spectral Methods" scheme="https://chenx.space/profile/tags/Spectral-Methods/"/>
+    <category term="Spectral Methods" scheme="https://chenx.space/profile/tags/Spectral-Methods/" />
     
   </entry>
   
   <entry>
-    <title>Function Approximation on Squares</title>
-    <link href="https://chenx.space/profile/2026/03/29/ApproxOnSquare/"/>
+    <title>正方形上的函数逼近</title>
+    <link href="https://chenx.space/profile/2026/03/29/ApproxOnSquare/" />
     <id>https://chenx.space/profile/2026/03/29/ApproxOnSquare/</id>
     <published>2026-03-28T16:00:00.000Z</published>
-    <updated>2026-07-26T08:27:45.806Z</updated>
+    <updated>2026-12-19T10:26:03.099Z</updated>
     
     
     
     
-    <summary type="html">Notes about two dimensional function approximation on squares, based on Alex Townsend&#39;s PhD thesis.</summary>
+    <summary type="text">从二元函数的低秩分离表示理解正方形上的逼近，笔记依据 Alex Townsend 的博士论文。</summary>
     
     
     
-    <category term="Study" scheme="https://chenx.space/profile/categories/Study/"/>
+    <category term="Study" scheme="https://chenx.space/profile/categories/Study/" />
     
     
-    <category term="Scientific Computing" scheme="https://chenx.space/profile/tags/Scientific-Computing/"/>
+    <category term="Scientific Computing" scheme="https://chenx.space/profile/tags/Scientific-Computing/" />
     
   </entry>
   
   <entry>
-    <title>Radial Basis Function Approximation</title>
-    <link href="https://chenx.space/profile/2026/03/21/RBF/"/>
+    <title>径向基函数逼近</title>
+    <link href="https://chenx.space/profile/2026/03/21/RBF/" />
     <id>https://chenx.space/profile/2026/03/21/RBF/</id>
     <published>2026-03-20T16:00:00.000Z</published>
-    <updated>2026-03-21T13:33:47.000Z</updated>
+    <updated>2026-12-19T10:11:03.184Z</updated>
     
     
     
     
-    <summary type="html">Adcock, Ben, Daan Huybrechs, and Cecile Piret. *Stable and accurate least squares radial basis function approximations on bounded domains.* SIAM Journal on Numerical Analysis 62.6 (2024): 2698-2718.</summary>
+    <summary type="text">形状参数如何影响逼近精度与矩阵条件数，以及有界区域上稳定的最小二乘逼近。</summary>
     
     
     
-    <category term="Paper Notes" scheme="https://chenx.space/profile/categories/Paper-Notes/"/>
+    <category term="Paper Notes" scheme="https://chenx.space/profile/categories/Paper-Notes/" />
     
     
-    <category term="Scientific Computing" scheme="https://chenx.space/profile/tags/Scientific-Computing/"/>
+    <category term="Scientific Computing" scheme="https://chenx.space/profile/tags/Scientific-Computing/" />
     
-    <category term="High-Dimensional Problems" scheme="https://chenx.space/profile/tags/High-Dimensional-Problems/"/>
+    <category term="High-Dimensional Problems" scheme="https://chenx.space/profile/tags/High-Dimensional-Problems/" />
     
   </entry>
   
   <entry>
-    <title>Spectral Method on Disk</title>
-    <link href="https://chenx.space/profile/2026/03/13/DiskSpectralMethod/"/>
+    <title>圆盘上的谱方法</title>
+    <link href="https://chenx.space/profile/2026/03/13/DiskSpectralMethod/" />
     <id>https://chenx.space/profile/2026/03/13/DiskSpectralMethod/</id>
     <published>2026-03-12T16:00:00.000Z</published>
-    <updated>2026-07-26T08:26:48.923Z</updated>
+    <updated>2026-12-19T10:25:49.357Z</updated>
     
     
     
     
-    <summary type="html">John P. Boyd, Fu Yu, *Comparing seven spectral methods for interpolation and for solving the Poisson equation in a disk: Zernike polynomials, Logan–Shepp ridge polynomials, Chebyshev–Fourier Series, cylindrical Robert functions, Bessel–Fourier expansions, square-to-disk conformal mapping and radial basis functions.* Journal of Computational Physics, 230.4 (2011).</summary>
+    <summary type="text">比较圆盘上插值与 Poisson 方程求解的七种谱方法。</summary>
     
     
     
-    <category term="Paper Notes" scheme="https://chenx.space/profile/categories/Paper-Notes/"/>
+    <category term="Paper Notes" scheme="https://chenx.space/profile/categories/Paper-Notes/" />
     
     
-    <category term="Spectral Method" scheme="https://chenx.space/profile/tags/Spectral-Method/"/>
+    <category term="Spectral Method" scheme="https://chenx.space/profile/tags/Spectral-Method/" />
     
-    <category term="High-Dimensional Problems" scheme="https://chenx.space/profile/tags/High-Dimensional-Problems/"/>
+    <category term="High-Dimensional Problems" scheme="https://chenx.space/profile/tags/High-Dimensional-Problems/" />
     
   </entry>
   
   <entry>
-    <title>AAA Algorithm</title>
-    <link href="https://chenx.space/profile/2026/03/12/AAA/"/>
+    <title>AAA 有理逼近算法</title>
+    <link href="https://chenx.space/profile/2026/03/12/AAA/" />
     <id>https://chenx.space/profile/2026/03/12/AAA/</id>
     <published>2026-03-11T16:00:00.000Z</published>
-    <updated>2026-03-22T08:41:01.000Z</updated>
+    <updated>2026-12-19T10:22:06.843Z</updated>
     
     
     
     
-    <summary type="html">Nakatsukasa, Yuji, Olivier Sète, and Lloyd N. Trefethen. *The AAA algorithm for rational approximation.* SIAM Journal on Scientific Computing 40.3 (2018).</summary>
+    <summary type="text">Nakatsukasa、Sète 与 Trefethen 的自适应有理逼近算法。</summary>
     
     
     
-    <category term="Paper Notes" scheme="https://chenx.space/profile/categories/Paper-Notes/"/>
+    <category term="Paper Notes" scheme="https://chenx.space/profile/categories/Paper-Notes/" />
     
     
-    <category term="Rational Approximation" scheme="https://chenx.space/profile/tags/Rational-Approximation/"/>
+    <category term="Rational Approximation" scheme="https://chenx.space/profile/tags/Rational-Approximation/" />
     
   </entry>
   
   <entry>
-    <title>Oscillatory Differential Equations</title>
-    <link href="https://chenx.space/profile/2026/03/08/OscillatoryDE/"/>
+    <title>振荡微分方程</title>
+    <link href="https://chenx.space/profile/2026/03/08/OscillatoryDE/" />
     <id>https://chenx.space/profile/2026/03/08/OscillatoryDE/</id>
     <published>2026-03-07T16:00:00.000Z</published>
-    <updated>2026-11-04T12:41:19.619Z</updated>
+    <updated>2026-12-19T10:24:18.448Z</updated>
     
     
     
     
-    <summary type="html">Stojimirovic, Tara, and James Bremer. *An accelerated frequency-independent solver for oscillatory differential equations.* IMA Journal of Numerical Analysis (2026). </summary>
+    <summary type="text">Stojimirovic 与 Bremer 关于振荡方程求解器的工作。</summary>
     
     
     
-    <category term="Paper Notes" scheme="https://chenx.space/profile/categories/Paper-Notes/"/>
+    <category term="Paper Notes" scheme="https://chenx.space/profile/categories/Paper-Notes/" />
     
     
-    <category term="Scientific Computing" scheme="https://chenx.space/profile/tags/Scientific-Computing/"/>
+    <category term="Scientific Computing" scheme="https://chenx.space/profile/tags/Scientific-Computing/" />
     
-    <category term="Fast Algorithm" scheme="https://chenx.space/profile/tags/Fast-Algorithm/"/>
+    <category term="Fast Algorithm" scheme="https://chenx.space/profile/tags/Fast-Algorithm/" />
     
   </entry>
   
   <entry>
-    <title>Laplace Transform and its Inversion</title>
-    <link href="https://chenx.space/profile/2026/02/05/LaplaceTransform/"/>
+    <title>Laplace 变换及其反演</title>
+    <link href="https://chenx.space/profile/2026/02/05/LaplaceTransform/" />
     <id>https://chenx.space/profile/2026/02/05/LaplaceTransform/</id>
     <published>2026-02-04T16:00:00.000Z</published>
-    <updated>2026-03-08T03:42:59.000Z</updated>
+    <updated>2026-12-19T10:24:18.451Z</updated>
     
     
     
     
-    <summary type="html">Notes about the basic theory of Laplace transform and inversion methods, including numerical techniques for computing them.</summary>
+    <summary type="text">从基本性质到数值反演方法。</summary>
     
     
     
-    <category term="Study" scheme="https://chenx.space/profile/categories/Study/"/>
+    <category term="Study" scheme="https://chenx.space/profile/categories/Study/" />
     
     
-    <category term="Analysis" scheme="https://chenx.space/profile/tags/Analysis/"/>
+    <category term="Analysis" scheme="https://chenx.space/profile/tags/Analysis/" />
     
-    <category term="Scientific Computing" scheme="https://chenx.space/profile/tags/Scientific-Computing/"/>
+    <category term="Scientific Computing" scheme="https://chenx.space/profile/tags/Scientific-Computing/" />
     
   </entry>
   
   <entry>
-    <title>Clenshaw–Curtis &amp; Gauss Quadrature</title>
-    <link href="https://chenx.space/profile/2026/01/29/Quadrature/"/>
+    <title>Clenshaw–Curtis 与 Gauss 求积</title>
+    <link href="https://chenx.space/profile/2026/01/29/Quadrature/" />
     <id>https://chenx.space/profile/2026/01/29/Quadrature/</id>
     <published>2026-01-28T16:00:00.000Z</published>
-    <updated>2026-01-30T13:09:28.000Z</updated>
+    <updated>2026-12-19T10:17:44.816Z</updated>
     
     
     
     
-    <summary type="html">An overview of Clenshaw–Curtis and Gauss quadrature methods for numerical integration, as well as the computation of quadrature nodes and weights.</summary>
+    <summary type="text">比较两类求积公式的节点、权重与数值积分效果。</summary>
     
     
     
-    <category term="Study" scheme="https://chenx.space/profile/categories/Study/"/>
+    <category term="Study" scheme="https://chenx.space/profile/categories/Study/" />
     
     
-    <category term="Scientific Computing" scheme="https://chenx.space/profile/tags/Scientific-Computing/"/>
+    <category term="Scientific Computing" scheme="https://chenx.space/profile/tags/Scientific-Computing/" />
     
   </entry>
   
   <entry>
-    <title>Clenshaw Algorithm</title>
-    <link href="https://chenx.space/profile/2026/01/28/Clenshaw/"/>
+    <title>Clenshaw 算法</title>
+    <link href="https://chenx.space/profile/2026/01/28/Clenshaw/" />
     <id>https://chenx.space/profile/2026/01/28/Clenshaw/</id>
     <published>2026-01-27T16:00:00.000Z</published>
-    <updated>2026-01-29T06:03:02.000Z</updated>
+    <updated>2026-12-19T10:17:44.812Z</updated>
     
     
     
     
-    <summary type="html">A brief introduction to Clenshaw algorithm for evaluating orthogonal polynomial expansions.</summary>
+    <summary type="text">利用三项递推关系计算正交多项式展开的值。</summary>
     
     
     
-    <category term="Study" scheme="https://chenx.space/profile/categories/Study/"/>
+    <category term="Study" scheme="https://chenx.space/profile/categories/Study/" />
     
     
-    <category term="Scientific Computing" scheme="https://chenx.space/profile/tags/Scientific-Computing/"/>
+    <category term="Scientific Computing" scheme="https://chenx.space/profile/tags/Scientific-Computing/" />
     
   </entry>
   
   <entry>
     <title>Weighted Residual Methods</title>
-    <link href="https://chenx.space/profile/2025/11/21/WeightResidual/"/>
+    <link href="https://chenx.space/profile/2025/11/21/WeightResidual/" />
     <id>https://chenx.space/profile/2025/11/21/WeightResidual/</id>
     <published>2025-11-20T16:00:00.000Z</published>
-    <updated>2026-07-25T07:31:42.964Z</updated>
+    <updated>2026-12-19T10:19:11.055Z</updated>
     
     
     
     
-    <summary type="html">Introduction to pseudo-spectral methods, method of moments, least squares, and Galerkin method.</summary>
+    <summary type="text">Pseudospectral, moment, least-squares and Galerkin methods.</summary>
     
     
     
-    <category term="Book" scheme="https://chenx.space/profile/categories/Book/"/>
+    <category term="Book" scheme="https://chenx.space/profile/categories/Book/" />
     
     
-    <category term="Spectral Method" scheme="https://chenx.space/profile/tags/Spectral-Method/"/>
+    <category term="Spectral Method" scheme="https://chenx.space/profile/tags/Spectral-Method/" />
     
   </entry>
   
   <entry>
     <title>Jacobi Matrices</title>
-    <link href="https://chenx.space/profile/2025/06/22/JacobiMatrices/"/>
+    <link href="https://chenx.space/profile/2025/06/22/JacobiMatrices/" />
     <id>https://chenx.space/profile/2025/06/22/JacobiMatrices/</id>
     <published>2025-06-21T16:00:00.000Z</published>
-    <updated>2026-07-25T07:34:29.931Z</updated>
+    <updated>2026-12-19T10:10:38.830Z</updated>
     
     
     
     
-    <summary type="html">Jacobi matrices represent a cornerstone binding two wings of the same building: One is built from moments, continued fractions, and polynomials, with the purpose of approximating functions and integrals. The other is built from vectors, vector spaces, operators, and matrices with the purpose of matrix computations such as solving linear algebraic systems and approximating eigenvalues.
- -- Krylov Subspace Methods - Principles and Analysis</summary>
+    <summary type="text">The connections between moments, orthogonal polynomials and Jacobi matrices.</summary>
     
     
     
     
-    <category term="Scientific Computing" scheme="https://chenx.space/profile/tags/Scientific-Computing/"/>
+    <category term="Scientific Computing" scheme="https://chenx.space/profile/tags/Scientific-Computing/" />
     
   </entry>
   
   <entry>
-    <title>Optimization Algorithms - Dual Algorithms &amp; ALM &amp; ADMM &amp; BCD</title>
-    <link href="https://chenx.space/profile/2025/06/10/DualAlgorithm/"/>
+    <title>对偶算法与增广拉格朗日法</title>
+    <link href="https://chenx.space/profile/2025/06/10/DualAlgorithm/" />
     <id>https://chenx.space/profile/2025/06/10/DualAlgorithm/</id>
     <published>2025-06-09T16:00:00.000Z</published>
-    <updated>2026-07-25T07:33:36.299Z</updated>
+    <updated>2026-12-19T10:20:28.888Z</updated>
     
     
     
     
-    <summary type="html">USTC 2025 Spring Semester Course Notes for Optimization Algorithms. </summary>
+    <summary type="text">对偶方法、交替方向乘子法与分块坐标下降法。</summary>
     
     
     
     
-    <category term="Scientific Computing" scheme="https://chenx.space/profile/tags/Scientific-Computing/"/>
+    <category term="Scientific Computing" scheme="https://chenx.space/profile/tags/Scientific-Computing/" />
     
   </entry>
   
   <entry>
-    <title>Optimization Algorithms - Newton&#39;s Methods</title>
-    <link href="https://chenx.space/profile/2025/06/10/NewtonMethod/"/>
+    <title>最优化算法中的 Newton 法</title>
+    <link href="https://chenx.space/profile/2025/06/10/NewtonMethod/" />
     <id>https://chenx.space/profile/2025/06/10/NewtonMethod/</id>
     <published>2025-06-09T16:00:00.000Z</published>
-    <updated>2026-07-25T07:34:53.872Z</updated>
+    <updated>2026-12-19T10:18:15.459Z</updated>
     
     
     
     
-    <summary type="html">USTC 2025 Spring Semester Course Notes for Optimization Algorithms. </summary>
+    <summary type="text">最优化算法课程笔记，讨论 Newton 法及其变体。</summary>
     
     
     
     
-    <category term="Scientific Computing" scheme="https://chenx.space/profile/tags/Scientific-Computing/"/>
+    <category term="Scientific Computing" scheme="https://chenx.space/profile/tags/Scientific-Computing/" />
+    
+  </entry>
+  
+  <entry>
+    <title>梯度法</title>
+    <link href="https://chenx.space/profile/2025/05/26/GradMethod/" />
+    <id>https://chenx.space/profile/2025/05/26/GradMethod/</id>
+    <published>2025-05-25T16:00:00.000Z</published>
+    <updated>2026-12-19T10:32:25.943Z</updated>
+    
+    
+    
+    
+    <summary type="text">从步长选择和收敛性分析出发，讨论次梯度法、动量法、加速近端梯度法与随机梯度法。</summary>
+    
+    
+    
+    
+    <category term="Scientific Computing" scheme="https://chenx.space/profile/tags/Scientific-Computing/" />
+    
+  </entry>
+  
+  <entry>
+    <title>最优化算法基础理论</title>
+    <link href="https://chenx.space/profile/2025/05/08/OptTheory/" />
+    <id>https://chenx.space/profile/2025/05/08/OptTheory/</id>
+    <published>2025-05-07T16:00:00.000Z</published>
+    <updated>2026-12-19T10:32:25.922Z</updated>
+    
+    
+    
+    
+    <summary type="text">最优化问题的基本理论与算法分析。</summary>
+    
+    
+    
+    
+    <category term="Scientific Computing" scheme="https://chenx.space/profile/tags/Scientific-Computing/" />
     
   </entry>
   
