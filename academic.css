@@ -1,3 +1,15 @@
+/* MathJax 3.2.2 TeX font, Apache 2.0. See fonts/LICENSE-MathJax.txt. */
+@font-face {
+  font-family: "Math Alpha";
+  src: url("./fonts/MathJax_Math-Italic.woff") format("woff");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+03B1;
+  ascent-override: 45%;
+  descent-override: 1%;
+  line-gap-override: 0%;
+}
 :root {
   color-scheme: light;
   --ink: #20252b;
@@ -40,10 +52,17 @@ a:hover, a:focus-visible { text-decoration: underline 1px currentColor; }
   flex-wrap:wrap;
 }
 .mast {
+  align-items:center;
   justify-content: space-between; border-bottom:1px solid var(--ink);
   padding-bottom:1.05rem; margin-bottom:1.8rem;
 }
-.name { color: var(--ink); font: 2.75rem/1.2 Georgia, serif; letter-spacing:-.035em; }
+.mast .name {
+  display: inline-block;
+  color: var(--ink);
+  font: 6.5rem/.56 "Math Alpha", "Cambria Math", "Times New Roman", serif;
+  text-decoration: none;
+}
+.mast .name:hover { color: var(--blue); text-decoration: none; }
 .mast nav, footer, .pager, .terms, .meta, time, .search, summary, .topics span, .notice a {
   font: .94rem/1.6 var(--sans);
   color: var(--muted);
@@ -112,9 +131,9 @@ mjx-container[jax="SVG"]:not([display="true"]) {max-width:100%;}
 mjx-container[jax="SVG"]:not([display="true"]) > svg {max-width:100%;height:auto;}
 @media(max-width:43rem){
   body {font-size:1rem;}
-  .mast {display:block; margin-bottom:1.45rem;}
-  .name {font-size:2.35rem;}
-  .mast nav {margin-top:.8rem;gap:.4rem clamp(.63rem,3.4vw,1rem);font-size:.875rem;}
+  .mast {margin-bottom:1.45rem;gap:.6rem;}
+  .mast .name {font-size:5.1rem;}
+  .mast nav {gap:.4rem clamp(.55rem,3vw,1rem);font-size:.875rem;}
   .switch {padding-left:.75rem;}
   .intro {font-size:1rem; margin-bottom:1.75rem;}
   .entry {margin-bottom:1.8rem;}
@@ -123,6 +142,11 @@ mjx-container[jax="SVG"]:not([display="true"]) > svg {max-width:100%;height:auto
   .adjacent a {max-width:none;}
   .adjacent a[rel=next] {text-align:left; margin:0;}
   footer {gap:.5rem .75rem;}
+}
+@media(max-width:22rem){
+  .mast nav {gap:.35rem .45rem;font-size:.8125rem;}
+  .switch {padding-left:.45rem;}
+  .mast .name {font-size:4.5rem;}
 }
 @media print{
   .mast nav, footer, .adjacent, .contents, .comments {display:none;}
