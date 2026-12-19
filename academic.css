@@ -59,8 +59,20 @@ a:hover, a:focus-visible { text-decoration: underline 1px currentColor; }
 .mast .name {
   display: inline-block;
   color: var(--ink);
+  position: relative;
+  padding-right: .66em;
   font: 6.5rem/.56 "Math Alpha", "Cambria Math", "Times New Roman", serif;
   text-decoration: none;
+}
+/* Continue the lower stroke of alpha with a damped oscillation. */
+.mast .name::after {
+  content: "";
+  position: absolute;
+  left: .556em;
+  top: .06em;
+  width: .74em;
+  height: .48em;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 74 48' preserveAspectRatio='none'%3E%3Cpath d='M2 43 C9 32 11 4 20 4 S31 36 40 34 S50 11 58 17 S65 28 72 24' fill='none' stroke='%2320577a' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center / 100% 100%;
 }
 .mast .name:hover { color: var(--blue); text-decoration: none; }
 .mast nav, footer, .pager, .terms, .meta, time, .search, summary, .topics span, .notice a {
@@ -132,7 +144,7 @@ mjx-container[jax="SVG"]:not([display="true"]) > svg {max-width:100%;height:auto
 @media(max-width:43rem){
   body {font-size:1rem;}
   .mast {margin-bottom:1.45rem;gap:.6rem;}
-  .mast .name {font-size:5.1rem;}
+  .mast .name {font-size:clamp(2.875rem, 40vw - 5.15rem, 5.1rem);}
   .mast nav {gap:.4rem clamp(.55rem,3vw,1rem);font-size:.875rem;}
   .switch {padding-left:.75rem;}
   .intro {font-size:1rem; margin-bottom:1.75rem;}
@@ -143,10 +155,10 @@ mjx-container[jax="SVG"]:not([display="true"]) > svg {max-width:100%;height:auto
   .adjacent a[rel=next] {text-align:left; margin:0;}
   footer {gap:.5rem .75rem;}
 }
-@media(max-width:22rem){
-  .mast nav {gap:.35rem .45rem;font-size:.8125rem;}
+@media(max-width:25.5rem){
+  .mast nav {gap:.35rem clamp(.4rem, 6vw - .8rem, .7rem);font-size:.8125rem;}
   .switch {padding-left:.45rem;}
-  .mast .name {font-size:4.5rem;}
+  .mast {column-gap:.4rem;}
 }
 @media print{
   .mast nav, footer, .adjacent, .contents, .comments {display:none;}
