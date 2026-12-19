@@ -1,4 +1,4 @@
-# Xi Chen · Blog preview
+# Spectral Notes · Blog preview
 
 [中文](https://chenx.space/profile/) · [English](https://chenx.space/profile/en/)
 
