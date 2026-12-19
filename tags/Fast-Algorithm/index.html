@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>快速算法 · Xi Chen</title>
+<meta name="description" content="关于数值分析、快速算法与科学计算的笔记。">
+<link rel="canonical" href="../../zh/tags/Fast-Algorithm/index.html">
+
+<link rel="alternate" hreflang="zh-CN" href="../../zh/tags/Fast-Algorithm/index.html">
+<link rel="alternate" hreflang="en" href="../../en/tags/Fast-Algorithm/index.html">
+
+<link rel="alternate" type="application/atom+xml" title="Xi Chen" href="../../atom.xml">
+<link rel="stylesheet" href="../../academic.css">
+
+<meta name="generator" content="Hexo 7.1.1"></head>
+<body id="top">
+<header class="mast">
+  <a class="name" href="../../zh/index.html" lang="en">Xi Chen</a>
+  <nav aria-label="主导航">
+    
+      <a href="../../zh/index.html" >文章</a>
+    
+      <a href="../../zh/tags/index.html" >主题</a>
+    
+      <a href="../../zh/archives/index.html" >归档</a>
+    
+    <a target="_blank" rel="noopener" href="https://profile.chenx.space/">关于</a>
+    <a class="switch" href="../../en/tags/Fast-Algorithm/index.html" lang="en" hreflang="en" aria-label="Switch to English">English</a>
+  </nav>
+</header>
+<main>
+
+  <h1>快速算法</h1>
+  <label class="search">检索文章<input type="search" placeholder="输入标题、摘要或主题"></label>
+  <p hidden id="no-results">未找到匹配的文章。</p>
+  
+  <section class="year"><h2>2026</h2>
+    <div class="row" id="note-0" data-find="层次矩阵 Hierarchical Matrices 从拟可分矩阵、SSS 和 HSS 到 H 与 H² 矩阵，比较不同层次结构如何压缩远场相互作用，以及嵌套基如何在各层之间复用。 How quasiseparable, SSS, HSS, H and H² matrices compress off-diagonal blocks and reuse bases across levels. Scientific Computing 科学计算 Fast Algorithm 快速算法">
+      <time datetime="2026-11-04">11-04</time><a href="../../2026/11/04/HierarchicalMat/index.html">层次矩阵</a>
+    </div>
+  
+    <div class="row" id="note-1" data-find="蝶形算法 The Butterfly Algorithm 从互补低秩结构出发，介绍蝶形算法、蝶形分解，以及基于插值分解的矩阵构造方法。 From complementary low rank to butterfly factorization and its construction by interpolative decomposition. Scientific Computing 科学计算 Fast Algorithm 快速算法">
+      <time datetime="2026-11-04">11-04</time><a href="../../2026/11/04/Butterfly/index.html">蝶形算法</a>
+    </div>
+  
+    <div class="row" id="note-2" data-find="球谐变换 Spherical Harmonic Transforms 梳理球谐变换的快速算法，讨论经向与纬向计算的不同结构。 A survey of fast spherical harmonic transforms and the distinct roles of longitude and latitude. Scientific Computing 科学计算 Fast Algorithm 快速算法 Spectral Methods 谱方法">
+      <time datetime="2026-10-17">10-17</time><a href="../../2026/10/17/SphericalHarmonic/index.html">球谐变换</a>
+    </div>
+  
+    <div class="row" id="note-3" data-find="振荡微分方程 Oscillatory Differential Equations Stojimirovic 与 Bremer 关于振荡方程求解器的工作。 Notes on the frequency-independent solver of Stojimirovic and Bremer. Scientific Computing 科学计算 Fast Algorithm 快速算法">
+      <time datetime="2026-03-08">03-08</time><a href="../../2026/03/08/OscillatoryDE/index.html">振荡微分方程</a>
+    </div>
+  </section>
+  <section class="year"><h2>2024</h2>
+    <div class="row" id="note-4" data-find="快速 Fourier 变换 The Fast Fourier Transform 从有限群和线性代数的角度理解离散 Fourier 变换。 The discrete Fourier transform through finite groups and linear algebra. Scientific Computing 科学计算 Fast Algorithm 快速算法">
+      <time datetime="2024-04-28">04-28</time><a href="../../2024/04/28/FFT/index.html">快速 Fourier 变换</a>
+    </div>
+  </section>
+  <script>
+    const input=document.querySelector('input[type=search]');
+    input.addEventListener('input',()=>{
+      const q=input.value.trim().toLowerCase();
+      for(const row of document.querySelectorAll('.row')) row.hidden=!row.dataset.find.toLowerCase().includes(q);
+      for(const year of document.querySelectorAll('.year')) year.hidden=!year.querySelector('.row:not([hidden])');
+      document.querySelector('#no-results').hidden=!!document.querySelector('.row:not([hidden])');
+    });
+  </script>
+
+</main>
+<footer><span>© Xi Chen</span><a href="../../atom.xml">RSS</a><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx">GitHub</a><a href="#top">回到页首 ↑</a></footer>
+</body></html>

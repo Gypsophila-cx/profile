@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>数值计算基础 · Xi Chen</title>
+<meta name="description" content="数值线性代数、数值分析与微分方程数值解。">
+<link rel="canonical" href="index.html">
+
+<link rel="alternate" type="application/atom+xml" title="Xi Chen" href="../../../../atom.xml">
+<link rel="stylesheet" href="../../../../academic.css">
+<link rel="stylesheet" href="../../../../css/reveal-embed.css">
+<meta name="generator" content="Hexo 7.1.1"><style>mjx-container[jax="SVG"] {
+  direction: ltr;
+}
+
+mjx-container[jax="SVG"] > svg {
+  overflow: visible;
+}
+
+mjx-container[jax="SVG"][display="true"] {
+  display: block;
+  text-align: center;
+  margin: 1em 0;
+}
+
+mjx-container[jax="SVG"][justify="left"] {
+  text-align: left;
+}
+
+mjx-container[jax="SVG"][justify="right"] {
+  text-align: right;
+}
+
+g[data-mml-node="merror"] > g {
+  fill: red;
+  stroke: red;
+}
+
+g[data-mml-node="merror"] > rect[data-background] {
+  fill: yellow;
+  stroke: none;
+}
+
+g[data-mml-node="mtable"] > line[data-line] {
+  stroke-width: 70px;
+  fill: none;
+}
+
+g[data-mml-node="mtable"] > rect[data-frame] {
+  stroke-width: 70px;
+  fill: none;
+}
+
+g[data-mml-node="mtable"] > .mjx-dashed {
+  stroke-dasharray: 140;
+}
+
+g[data-mml-node="mtable"] > .mjx-dotted {
+  stroke-linecap: round;
+  stroke-dasharray: 0,140;
+}
+
+g[data-mml-node="mtable"] > svg {
+  overflow: visible;
+}
+
+[jax="SVG"] mjx-tool {
+  display: inline-block;
+  position: relative;
+  width: 0;
+  height: 0;
+}
+
+[jax="SVG"] mjx-tool > mjx-tip {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+mjx-tool > mjx-tip {
+  display: inline-block;
+  padding: .2em;
+  border: 1px solid #888;
+  font-size: 70%;
+  background-color: #F8F8F8;
+  color: black;
+  box-shadow: 2px 2px 5px #AAAAAA;
+}
+
+g[data-mml-node="maction"][data-toggle] {
+  cursor: pointer;
+}
+
+mjx-status {
+  display: block;
+  position: fixed;
+  left: 1em;
+  bottom: 1em;
+  min-width: 25%;
+  padding: .2em .4em;
+  border: 1px solid #888;
+  font-size: 90%;
+  background-color: #F8F8F8;
+  color: black;
+}
+
+foreignObject[data-mjx-xml] {
+  font-family: initial;
+  line-height: normal;
+  overflow: visible;
+}
+
+.MathJax path {
+  stroke-width: 3;
+}
+
+mjx-container[display="true"] {
+  overflow: auto hidden;
+}
+
+mjx-container[display="true"] + br {
+  display: none;
+}
+</style></head>
+<body id="top">
+<header class="mast">
+  <a class="name" href="../../../../zh/index.html" lang="en">Xi Chen</a>
+  <nav aria-label="主导航">
+    
+      <a href="../../../../zh/index.html" >文章</a>
+    
+      <a href="../../../../zh/tags/index.html" >主题</a>
+    
+      <a href="../../../../zh/archives/index.html" >归档</a>
+    
+    <a target="_blank" rel="noopener" href="https://profile.chenx.space/">关于</a>
+    <a class="switch" href="../../../../en/2024/07/25/NumericalCompute/index.html" lang="en" hreflang="en" aria-label="Switch to English">English</a>
+  </nav>
+</header>
+<main>
+
+  <article>
+    <h1>数值计算基础</h1>
+    <div class="meta"><time datetime="2024-07-25">2024年7月25日</time>
+       · <a href="../../../../zh/tags/Scientific-Computing/index.html">科学计算</a>
+    </div>
+    
+    
+    
+    <div class="prose" lang="zh-CN"><ol>
+<li>数值线性代数：<ul>
+<li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/MatrixCompute/LinearSystemAnalysis.pdf">数值计算和误差分析基础</a></li>
+<li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/MatrixCompute/DirectMethod.pdf">线性方程组的直接解法</a></li>
+<li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/MatrixCompute/IterativeMethod.pdf">线性方程组的迭代解法</a></li>
+<li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/MatrixCompute/LeastSquareAndQR.pdf">最小二乘问题和特征值问题</a></li>
+<li>参考书籍：<ul>
+<li>数值线性代数（徐树方，2013）</li>
+<li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/MatrixCompute/Books/Accuracy%20and%20Stability%20of%20Numerical%20Algorithms%20by%20Higham.pdf">Accuracy and Stability of Numerical Algorithms（Higham，2002）</a></li>
+<li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/MatrixCompute/Books/Fundamentals%20of%20Matrix%20Computations.pdf">Fundamentals of Matrix Computations（Watkins，2010）</a></li>
+<li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/MatrixCompute/Books/Iterative%20Methods%20for%20Sparse%20Linear%20Systems%2C%20Second%20Edition%20(Z-Library).pdf">Iterative Methods for Sparse Linear Systems（Saad，2000）</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li>数值分析：<ul>
+<li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/NumericalAnalysis/PolyApprox.pdf">插值和逼近</a></li>
+<li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/NumericalAnalysis/NIntDiff.pdf">数值微分和数值积分</a></li>
+<li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/NumericalAnalysis/NODE.pdf">常微分方程数值解</a></li>
+<li>参考书籍：<ul>
+<li>Numerical Analysis（David Kincaid, Ward Cheney）</li>
+<li>Numerical Analysis（Timothy Sauer，2014）</li>
+<li>Approximation Theory and Approximation Practice（Trefethen，2013）</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>有限差分法：<ul>
+<li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/FiniteDifferenceMethod/PDES.pdf">适定性理论</a></li>
+<li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/FiniteDifferenceMethod/Convergence.pdf">收敛性理论</a></li>
+<li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/FiniteDifferenceMethod/FDM.pdf">三类模型问题及其差分格式</a></li>
+<li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/FiniteDifferenceMethod/DispersionAndDissipation.pdf">色散性和耗散性</a></li>
+<li>参考书籍：<ul>
+<li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/FiniteDifferenceMethod/Books/Numerical%20Partial%20Differential%20Equations%20Finite%20Difference%20Methods%20by%20J.%20W.%20Thomas.pdf">Numerical Partial Differential Equations: Finite Difference Methods （J. W. Thomas，1995）</a></li>
+<li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/FiniteDifferenceMethod/Books/Time%20Dependent%20Problems%20and%20Difference%20Methods.pdf">Time Dependent Problems and Difference Methods（B. Gustafsson，1995）</a></li>
+<li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/FiniteDifferenceMethod/Books/%E5%81%8F%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8B%E7%9A%84%E6%9C%89%E9%99%90%E5%B7%AE%E5%88%86%E6%96%B9%E6%B3%95.pdf">偏微分方程的有限差分方法（张强，2017）</a>及其<a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/FiniteDifferenceMethod/Books/lecture_summer_school.pdf">暑期学校讲义</a></li>
+<li>Finite Difference Methods for Ordinary and Partial Differential Equations（LeVeque，2007）</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>有限元方法：<ul>
+<li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/FiniteElementMethod/Sobolev.pdf">Sobolev空间基础</a></li>
+<li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/FiniteElementMethod/FEM.pdf">椭圆边值问题的有限元方法和误差分析</a></li>
+<li>参考书籍：<ul>
+<li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/FiniteElementMethod/Books/Lecture%20Notes%20on%20Finite%20Element%20Methods%20for%20Partial%20Differential%20Equations.pdf">Lecture Notes on Finite Element Methods for Partial Differential Equations（Endre Süli，2019）</a></li>
+<li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/FiniteElementMethod/Books/johnson_FEM%E8%AF%BE%E6%9C%AC.pdf">Numerical Solution of Partial Differential Equations by the Finite Element Method（Claes Johnson，1987）</a></li>
+<li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/FiniteElementMethod/Books/Brenner_FEM.pdf">The Mathemactial Theory of Finite Element Methods（Brenner，2008）</a></li>
+<li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/FiniteElementMethod/Books/Partial%20Differential%20Equations.pdf">Partial Differential Equations （Lawrence C. Evans，1997）</a></li>
+<li><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx/NumericalNotes/blob/main/FiniteElementMethod/Books/Numerical%20Solution%20of%20Differential%20Equations%20Introduction%20to%20Finite%20Difference%20and%20Finite%20Element%20Methods.pdf">Numerical Solution of Partial Differential Equations, Introduction to Finite Difference and Finite Element Methods（Zhilin Li，2018）</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ol>
+</div>
+    <nav class="adjacent" aria-label="相邻文章">
+      <a rel="prev" href="../../../../zh/2024/06/04/HahnRiesz_Approx/index.html">← 用 Hahn–Banach 与 Riesz 表示定理证明可逼近性</a>
+      <a rel="next" href="../../../09/16/Algebra/index.html">代数学 →</a>
+    </nav>
+    
+    
+  </article>
+
+</main>
+<footer><span>© Xi Chen</span><a href="../../../../atom.xml">RSS</a><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx">GitHub</a><a href="#top">回到页首 ↑</a></footer>
+</body></html>

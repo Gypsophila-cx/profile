@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fast Algorithm · Xi Chen</title>
+<meta name="description" content="Notes on numerical analysis, fast algorithms and scientific computing.">
+<link rel="canonical" href="index.html">
+
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="alternate" hreflang="zh-CN" href="../../../zh/tags/Fast-Algorithm/index.html">
+
+<link rel="alternate" type="application/atom+xml" title="Xi Chen" href="../../../atom.xml">
+<link rel="stylesheet" href="../../../academic.css">
+
+<meta name="generator" content="Hexo 7.1.1"></head>
+<body id="top">
+<header class="mast">
+  <a class="name" href="../../index.html" lang="en">Xi Chen</a>
+  <nav aria-label="Navigation">
+    
+      <a href="../../index.html" >Notes</a>
+    
+      <a href="../index.html" >Topics</a>
+    
+      <a href="../../archives/index.html" >Archive</a>
+    
+    <a target="_blank" rel="noopener" href="https://profile.chenx.space/">About</a>
+    <a class="switch" href="../../../zh/tags/Fast-Algorithm/index.html" lang="zh-CN" hreflang="zh-CN" aria-label="切换至中文">中文</a>
+  </nav>
+</header>
+<main>
+
+  <h1>Fast Algorithm</h1>
+  <label class="search">Find notes<input type="search" placeholder="Search titles, abstracts or topics"></label>
+  <p hidden id="no-results">No matching notes.</p>
+  
+  <section class="year"><h2>2026</h2>
+    <div class="row" id="note-0" data-find="层次矩阵 Hierarchical Matrices 从拟可分矩阵、SSS 和 HSS 到 H 与 H² 矩阵，比较不同层次结构如何压缩远场相互作用，以及嵌套基如何在各层之间复用。 How quasiseparable, SSS, HSS, H and H² matrices compress off-diagonal blocks and reuse bases across levels. Scientific Computing Scientific Computing Fast Algorithm Fast Algorithm">
+      <time datetime="2026-11-04">11-04</time><a href="../../2026/11/04/HierarchicalMat/index.html">Hierarchical Matrices</a>
+    </div>
+  
+    <div class="row" id="note-1" data-find="蝶形算法 The Butterfly Algorithm 从互补低秩结构出发，介绍蝶形算法、蝶形分解，以及基于插值分解的矩阵构造方法。 From complementary low rank to butterfly factorization and its construction by interpolative decomposition. Scientific Computing Scientific Computing Fast Algorithm Fast Algorithm">
+      <time datetime="2026-11-04">11-04</time><a href="../../2026/11/04/Butterfly/index.html">The Butterfly Algorithm</a>
+    </div>
+  
+    <div class="row" id="note-2" data-find="球谐变换 Spherical Harmonic Transforms 梳理球谐变换的快速算法，讨论经向与纬向计算的不同结构。 A survey of fast spherical harmonic transforms and the distinct roles of longitude and latitude. Scientific Computing Scientific Computing Fast Algorithm Fast Algorithm Spectral Methods Spectral Methods">
+      <time datetime="2026-10-17">10-17</time><a href="../../2026/10/17/SphericalHarmonic/index.html">Spherical Harmonic Transforms</a>
+    </div>
+  
+    <div class="row" id="note-3" data-find="振荡微分方程 Oscillatory Differential Equations Stojimirovic 与 Bremer 关于振荡方程求解器的工作。 Notes on the frequency-independent solver of Stojimirovic and Bremer. Scientific Computing Scientific Computing Fast Algorithm Fast Algorithm">
+      <time datetime="2026-03-08">03-08</time><a href="../../2026/03/08/OscillatoryDE/index.html">Oscillatory Differential Equations</a>
+    </div>
+  </section>
+  <section class="year"><h2>2024</h2>
+    <div class="row" id="note-4" data-find="快速 Fourier 变换 The Fast Fourier Transform 从有限群和线性代数的角度理解离散 Fourier 变换。 The discrete Fourier transform through finite groups and linear algebra. Scientific Computing Scientific Computing Fast Algorithm Fast Algorithm">
+      <time datetime="2024-04-28">04-28</time><a href="../../2024/04/28/FFT/index.html">The Fast Fourier Transform</a>
+    </div>
+  </section>
+  <script>
+    const input=document.querySelector('input[type=search]');
+    input.addEventListener('input',()=>{
+      const q=input.value.trim().toLowerCase();
+      for(const row of document.querySelectorAll('.row')) row.hidden=!row.dataset.find.toLowerCase().includes(q);
+      for(const year of document.querySelectorAll('.year')) year.hidden=!year.querySelector('.row:not([hidden])');
+      document.querySelector('#no-results').hidden=!!document.querySelector('.row:not([hidden])');
+    });
+  </script>
+
+</main>
+<footer><span>© Xi Chen</span><a href="../../../atom.xml">RSS</a><a target="_blank" rel="noopener" href="https://github.com/Gypsophila-cx">GitHub</a><a href="#top">Back to top ↑</a></footer>
+</body></html>
